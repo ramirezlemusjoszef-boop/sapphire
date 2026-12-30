@@ -3,217 +3,234 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Sapphire and J's Jewelry Repairs, International Bazaar, Bay Street, Nassau</title>
-<meta name="description" content="Jewelry repairs in gold, silver and platinum by a jeweler with 10 years in Nassau. Genuine Colombian leather handbags, wallets, shoes and jackets. International Bazaar, Bay Street. WhatsApp 242-438-1852.">
-<meta property="og:title" content="Sapphire and J's Jewelry Repairs, Bay Street, Nassau">
-<meta property="og:description" content="Jewelry repairs upstairs. Leather, jewelry and coins downstairs.">
-<meta property="og:image" content="img/ring-bench.jpg">
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>💍</text></svg>">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Parisienne&family=Josefin+Sans:wght@600;700&family=Nunito+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<title>Sapphire, jewelry and repairs in the International Bazaar, Nassau</title>
+<meta name="description" content="A jewelry shop with its own jeweler upstairs. Repairs in gold, silver and platinum, plus chains, watches, sunglasses and Colombian leather. International Bazaar, Bay Street, about 5 minutes on foot from the cruise port.">
+<meta property="og:title" content="Sapphire, International Bazaar, Nassau">
+<meta property="og:description" content="A jewelry shop with its own jeweler upstairs.">
+<meta property="og:image" content="https://sapphire-jmk4.onrender.com/img/ring-bench.jpg">
+<meta name="theme-color" content="#12275A">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M8 5h16l6 8-14 15L2 13z' fill='%232C56B8'/%3E%3Cpath d='M2 13h28M12 5l-3 8 7 15 7-15-3-8' fill='none' stroke='%23CFE0FF' stroke-width='1.300'/%3E%3C/svg%3E">
 <style>
-:root{
-  --mint:#A9D9CE; --mint-deep:#4F8F84; --mint-pale:#E6F4F0;
-  --sapphire:#1D3461; --gold:#E2BD3B; --paper:#F7FAF8; --ink:#1F2B30;
-  --script:'Parisienne', 'Brush Script MT', cursive;
-  --head:'Josefin Sans', 'Trebuchet MS', Arial, sans-serif;
-  --body:'Nunito Sans', 'Segoe UI', Arial, sans-serif;
-}
-*{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--body);font-size:17px;line-height:1.6}
-img{max-width:100%;display:block}
+@font-face{font-family:Yeseva;src:url(fonts/yeseva-one-latin-400-normal.woff2) format('woff2');font-display:swap}
+@font-face{font-family:Figtree;font-weight:400;src:url(fonts/figtree-latin-400-normal.woff2) format('woff2');font-display:swap}
+@font-face{font-family:Figtree;font-weight:600;src:url(fonts/figtree-latin-600-normal.woff2) format('woff2');font-display:swap}
+@font-face{font-family:Parisienne;src:url(fonts/parisienne-latin-400-normal.woff2) format('woff2');font-display:swap}
+:root{--stone:#12275A;--stone-2:#1C3A80;--mint:#A9D9CE;--mint-2:#DDF0EB;--gold:#E3BE55;--ink:#14203D;--pad:clamp(20px,5vw,64px)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font:400 1.0625rem/1.6 Figtree,'Segoe UI',Arial,sans-serif;color:var(--ink);background:#fff}
+img{display:block;max-width:100%;height:auto}
 a{color:inherit}
 :focus-visible{outline:3px solid var(--gold);outline-offset:3px}
-.wrap{max-width:1080px;margin:0 auto;padding:0 22px}
-h2{font-family:var(--head);font-weight:700;color:var(--sapphire);font-size:clamp(1.6rem,4.5vw,2.3rem);line-height:1.15;margin:0 0 .6em;letter-spacing:.01em}
-p{margin:0 0 1em;max-width:62ch}
+h1,h2{font-family:Yeseva,Georgia,serif;font-weight:400;line-height:1.08;text-wrap:balance}
+h2{font-size:clamp(2rem,1.3rem + 2.800vw,3.300rem)}
+p{max-width:54ch;text-wrap:pretty}
+.in{max-width:1240px;margin:0 auto;padding-inline:var(--pad)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 26px;border-radius:6px;font-weight:600;text-decoration:none;border:0;font-size:1.0625rem;font-family:inherit;cursor:pointer}
+.gold{background:var(--gold);color:var(--ink)}.gold:hover{background:#F0CF6E}
+.line{box-shadow:inset 0 0 0 2px currentColor}.line:hover{background:rgba(255,255,255,.12)}
+.blue{background:var(--stone);color:#fff}.blue:hover{background:var(--stone-2)}
+.acts{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
 
-/* Arched frames echo the arched sign and doorways of the building */
-.arch{border-radius:999px 999px 18px 18px;overflow:hidden;background:var(--mint-pale)}
-.arch img{width:100%;height:100%;object-fit:cover}
+/* hero: the pendant hangs from the top of the page */
+.hero{background:var(--stone);color:#fff;overflow:hidden}
+.top{display:flex;align-items:center;gap:clamp(28px,4vw,56px);padding-top:18px;position:relative;z-index:2}
+.logo{font:400 2.700rem/1.2 Parisienne,cursive;text-decoration:none;color:#fff}
+.top nav{display:flex;gap:28px}.top nav a{text-decoration:none;font-weight:600}.top nav a:hover{color:var(--gold)}
+.stage{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(24px,4vw,64px);align-items:center;min-height:min(660px,84vh);padding-block:20px 56px}
+.hero h1{font-size:clamp(2.500rem,1.400rem + 4.200vw,4.700rem)}
+.hero p{margin-top:22px;font-size:1.175rem;color:#D9E3F8}
+.hang{position:relative;align-self:start;margin-top:-104px;transform-origin:50% 0;animation:settle 3.200s cubic-bezier(.3,.1,.3,1) 1}
+.hang::before{content:"";display:block;width:14px;height:clamp(150px,21vw,272px);margin-left:calc(46.300% - 7px);background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='30'%3E%3Cg fill='none' stroke='%23D9B44A' stroke-width='2.6'%3E%3Cellipse cx='7' cy='9' rx='4.6' ry='7.4'/%3E%3Cpath d='M7 14v11' stroke-linecap='round'/%3E%3C/g%3E%3Cpath d='M4.2 6.5c.3-2 1.200-3 2.400-3.300' stroke='%23FFF0BD' stroke-width='1.300' fill='none'/%3E%3C/svg%3E") 0 100% repeat-y}
+.hang img{width:100%;margin-top:-6px;filter:drop-shadow(0 26px 26px rgba(3,9,30,.55))}
+@keyframes settle{0%{transform:rotate(3.200deg)}22%{transform:rotate(-2.100deg)}44%{transform:rotate(1.200deg)}66%{transform:rotate(-.6deg)}84%{transform:rotate(.25deg)}100%{transform:none}}
 
-/* Hero */
-.hero{background:var(--mint);padding:28px 0 56px;position:relative}
-.hero .wrap{display:grid;gap:34px;align-items:center}
-.wordmark{font-family:var(--script);font-size:clamp(4rem,16vw,7.5rem);line-height:1;color:var(--ink);margin:10px 0 6px;font-weight:400}
-.floors{font-family:var(--head);font-weight:600;font-size:clamp(1.05rem,3.4vw,1.3rem);color:var(--sapphire);margin:0 0 18px;line-height:1.45}
-.years{font-size:1.05rem;max-width:34ch}
-.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
-.btn{display:inline-flex;align-items:center;gap:10px;padding:14px 22px;border-radius:999px;font-weight:700;text-decoration:none;font-size:1rem;border:2px solid var(--sapphire);min-height:48px}
-.btn-wa{background:var(--sapphire);color:#fff}
-.btn-wa:hover{background:#142648}
-.btn-call{background:transparent;color:var(--sapphire)}
-.btn-call:hover{background:rgba(29,52,97,.08)}
-.hero .arch{max-width:360px;aspect-ratio:3/4;justify-self:center;width:100%;border:6px solid var(--paper)}
-@media(min-width:820px){
-  .hero .wrap{grid-template-columns:1.15fr .85fr}
-  .hero{padding:48px 0 72px}
+/* repairs */
+.fix{padding-block:clamp(64px,9vw,120px)}
+.fix .in{display:grid;grid-template-columns:minmax(0,.82fr) minmax(0,1fr);gap:clamp(32px,6vw,88px);align-items:center}
+.fix h2+p{margin-top:18px}
+.ask{margin-top:34px}
+.ask h3{font-size:1.175rem;font-weight:600;margin-bottom:14px}
+.opts{display:flex;flex-wrap:wrap;gap:8px}
+.opt{font:600 1rem/1.2 Figtree,Arial,sans-serif;color:var(--ink);background:var(--mint-2);border:0;border-radius:6px;padding:0 16px;min-height:46px;cursor:pointer}
+.opt:hover{background:var(--mint)}
+.opt[aria-pressed=true]{background:var(--stone);color:#fff}
+.msg{margin:20px 0 16px;padding-left:16px;border-left:3px solid var(--mint);min-height:3.200em;display:flex;align-items:center}
+
+/* custom */
+.custom{background:var(--mint)}
+.custom .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.9fr);gap:clamp(24px,6vw,88px);align-items:center;padding-block:clamp(56px,7vw,88px)}
+.custom p{margin-top:18px}
+.custom img{width:min(100%,430px);margin-inline:auto;filter:drop-shadow(0 22px 22px rgba(18,60,60,.38))}
+
+/* shop */
+.shop{padding-top:clamp(64px,9vw,120px)}
+.shop .in>p{margin-top:18px}
+.objs{list-style:none;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px;margin-top:44px}
+.objs a{display:block;text-align:center;text-decoration:none}
+.obj{display:grid;place-items:center;height:290px}
+.obj img{filter:drop-shadow(0 14px 12px rgba(18,39,90,.3));max-height:260px;width:auto;transition:transform .35s ease}
+.obj .o-flowers{max-height:215px}.obj .o-coin-big{max-height:225px}.obj .o-coin-zodiac{max-height:195px}
+.objs b{display:block;font-weight:600;font-size:1.125rem}
+.objs a>span:last-child{text-decoration:underline;text-underline-offset:4px;text-decoration-color:var(--gold);text-decoration-thickness:2px}
+@media(hover:hover){.objs a:hover img{transform:translateY(-8px)}}
+.pics{display:grid;grid-template-columns:1.46fr .75fr;gap:clamp(16px,2.500vw,32px);margin-top:clamp(48px,6vw,80px);align-items:start}
+.pics figcaption{margin-top:12px}.pics figcaption b{font-weight:600}
+.leather{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,6vw,88px);margin-block:clamp(56px,7vw,96px);align-items:start}
+
+/* sunglasses */
+.sun{position:relative;color:#fff;background:#1B62B5}
+.sun img{width:100%;height:clamp(460px,58vw,820px);object-fit:cover;object-position:50% 40%}
+.sun div{position:absolute;left:0;right:0;top:0;padding-top:clamp(28px,4vw,56px)}
+.sun p{margin-top:12px;font-size:1.125rem;max-width:36ch}
+
+/* find */
+.find{padding-block:clamp(64px,9vw,120px)}
+.find ol{list-style:none;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(18px,2.500vw,32px);margin-top:40px}
+.find li b{display:block;font-weight:600;font-size:1.175rem;margin:16px 0 4px}
+.clam{margin-top:44px;font-size:1.175rem;max-width:62ch}.clam a{font-weight:600;text-decoration-color:var(--gold);text-decoration-thickness:2px;text-underline-offset:4px}
+
+footer{background:var(--stone);color:#fff;padding-block:clamp(56px,7vw,88px)}
+footer .in{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:36px;align-items:end}
+footer .logo{font-size:clamp(3.500rem,8vw,6rem);line-height:1.100}
+footer p{margin-top:14px;color:#D9E3F8}footer p a{color:#fff}
+footer .acts{margin:0}
+.bar{display:none}
+
+@media(max-width:820px){
+  .top nav{display:none}
+  .stage{grid-template-columns:1fr;gap:26px;padding-block:0 44px;min-height:0}
+  .hang{order:-1;margin:-72px auto 0;width:min(86%,400px)}
+  .hang::before{height:132px}
+  .fix .in,.custom .in,.leather,footer .in{grid-template-columns:1fr}
+  .custom .pic{order:-1}.custom img{width:min(74%,320px)}
+  .objs{grid-template-columns:1fr 1fr;gap:30px 12px}.obj{height:210px}
+  .obj img{max-height:195px}.obj .o-flowers{max-height:none;width:min(100%,170px)}.obj .o-coin-big{max-height:175px}.obj .o-coin-zodiac{max-height:155px}
+  .pics{grid-template-columns:1fr}
+  .find ol{grid-template-columns:1fr;gap:36px}
+  .leather{gap:18px}
+  .sun{background:#3581db;display:flex;flex-direction:column-reverse}.sun div{position:static;padding-block:36px 4px}.sun div .in{padding-bottom:0}.sun img{height:auto}
+  .acts .btn{flex:1 0 auto;padding-inline:18px;white-space:nowrap}
+  .send{width:100%}
+  .bar{position:fixed;inset:auto 0 0;z-index:9;display:grid;grid-template-columns:1.500fr 1fr;gap:8px;padding:8px 12px calc(8px + env(safe-area-inset-bottom,0px));background:#fff;box-shadow:0 -1px 0 #cfdcea;transform:translateY(110%);visibility:hidden;transition:transform .25s,visibility .25s}
+  .bar.on{transform:none;visibility:visible}
 }
-
-/* Bench / repairs */
-.bench{padding:64px 0}
-.bench .wrap{display:grid;gap:40px}
-@media(min-width:860px){.bench .wrap{grid-template-columns:.8fr 1.2fr;align-items:start}}
-.bench .arch{aspect-ratio:3/4;max-width:340px}
-.picker{background:#fff;border:2px solid var(--mint);border-radius:22px;padding:24px}
-.picker h3{font-family:var(--head);font-size:1.25rem;color:var(--sapphire);margin:0 0 4px}
-.picker .hint{font-size:.95rem;color:#51626a;margin-bottom:16px}
-.options{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:20px}
-.opt{font:inherit;font-size:.97rem;padding:10px 16px;border-radius:999px;border:2px solid var(--mint-deep);background:var(--paper);color:var(--ink);cursor:pointer;min-height:44px}
-.opt[aria-pressed="true"]{background:var(--mint-deep);color:#fff}
-.preview{background:var(--mint-pale);border-radius:14px 14px 14px 4px;padding:14px 16px;font-size:.98rem;margin-bottom:16px;min-height:3.2em}
-.picker .btn-wa{width:100%;justify-content:center}
-
-/* Downstairs */
-.shop{background:var(--sapphire);color:#EEF3FA;padding:64px 0}
-.shop h2{color:#fff}
-.shop .wrap{display:grid;gap:36px}
-@media(min-width:860px){.shop .wrap{grid-template-columns:1.2fr .8fr;align-items:center}}
-.goods{list-style:none;padding:0;margin:20px 0 0;display:grid;gap:18px}
-.goods li{border-left:4px solid var(--gold);padding-left:16px}
-.goods strong{display:block;font-family:var(--head);font-size:1.15rem;color:var(--gold);letter-spacing:.01em}
-.shop .arch{aspect-ratio:3/4;max-width:340px;justify-self:center;width:100%;border:6px solid var(--mint)}
-
-/* Find us: a real sequence, so the steps are numbered */
-.find{padding:64px 0}
-.steps{list-style:none;padding:0;margin:26px 0 0;display:grid;gap:26px;counter-reset:step}
-@media(min-width:760px){.steps{grid-template-columns:repeat(3,1fr)}}
-.steps li{counter-increment:step}
-.steps .arch{aspect-ratio:3/4;margin-bottom:14px}
-.steps h3{font-family:var(--head);color:var(--sapphire);font-size:1.12rem;margin:0 0 4px}
-.steps h3::before{content:counter(step);display:inline-grid;place-items:center;width:30px;height:30px;border-radius:50%;background:var(--gold);color:var(--ink);font-size:.95rem;margin-right:10px;vertical-align:1px}
-.steps p{font-size:.97rem}
-
-/* Contact */
-.contact{background:var(--mint);padding:56px 0 calc(56px + env(safe-area-inset-bottom,0px))}
-.contact .wordmark{font-size:clamp(3rem,11vw,4.5rem)}
-.contact p{font-size:1.05rem}
-.fine{font-size:.85rem;color:#3c4b51;margin-top:28px}
-
-@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.hang{animation:none}.obj img,.bar{transition:none}}
 </style>
 </head>
 <body>
 
-<header class="hero">
-  <div class="wrap">
-    <div>
-      <h1 class="wordmark">Sapphire</h1>
-      <p class="floors">Jewelry repairs upstairs.<br>Colombian leather, jewelry and coins downstairs.<br>International Bazaar, Bay Street.</p>
-      <p class="years">10 years repairing fine jewelry in Nassau, in gold, silver and platinum. Bring your piece in, or send us a photo first.</p>
-      <div class="cta">
-        <a class="btn btn-wa" href="https://wa.me/12424381852?text=Hi%2C%20I%20have%20a%20piece%20I%27d%20like%20you%20to%20look%20at." target="_blank" rel="noopener">Message us on WhatsApp</a>
-        <a class="btn btn-call" href="tel:+12424381852">Call 242-438-1852</a>
-      </div>
+<header class="hero" id="top">
+  <div class="in">
+    <div class="top">
+      <a class="logo" href="#top">Sapphire</a>
+      <nav aria-label="Main"><a href="#repairs">Repairs</a><a href="#custom">Custom pendants</a><a href="#shop">Shop</a><a href="#find">Find us</a></nav>
     </div>
-    <div class="arch">
-      <img src="img/ring-bench.jpg" alt="A yellow diamond ring with a diamond halo, held over the jeweler's workbench" width="900" height="1200">
+    <div class="stage">
+      <div>
+        <h1>A jewelry shop with its own jeweler upstairs</h1>
+        <p>Bring the ring that doesn't fit or the chain that snapped, or just come and look. We're in the International Bazaar, about 5 minutes on foot from the cruise port exit.</p>
+        <div class="acts"><a class="btn gold" href="https://wa.me/12424381852?text=Hi%2C%20I%27m%20on%20your%20website%20and%20have%20a%20question." target="_blank" rel="noopener">Message us on WhatsApp</a><a class="btn line" href="#find">Find us</a></div>
+      </div>
+      <div class="hang"><img src="img/pendant-name.webp" width="1130" height="736" alt="Name pendant covered in clear stones, with a gold-colored four-wheeler on top"></div>
     </div>
   </div>
 </header>
 
 <main>
-  <section class="bench" id="repairs">
-    <div class="wrap">
-      <div class="arch">
-        <img src="img/ring-top.jpg" alt="Close view of a cushion-cut yellow diamond set in a halo of small diamonds" width="900" height="1200" loading="lazy">
-      </div>
-      <div>
-        <h2>J's Jewelry Repairs, the workshop upstairs</h2>
-        <p>Rings that no longer fit, chains that snapped, stones that came loose. For 10 years this bench has been fixing the pieces people don't want to replace, in gold, silver and platinum, all by hand. Upstairs, you talk directly to the jeweler who does the work.</p>
-
-        <div class="picker" aria-labelledby="picker-title">
-          <h3 id="picker-title">What needs fixing?</h3>
-          <p class="hint">Pick one and we'll open WhatsApp with the message ready. Add a photo of the piece and we'll tell you what it needs.</p>
-          <div class="options" role="group" aria-label="Type of repair">
-            <button class="opt" type="button" aria-pressed="false" data-msg="a ring that needs resizing">Ring too big or small</button>
-            <button class="opt" type="button" aria-pressed="false" data-msg="a broken chain">Broken chain</button>
-            <button class="opt" type="button" aria-pressed="false" data-msg="a loose or missing stone">Loose or missing stone</button>
-            <button class="opt" type="button" aria-pressed="false" data-msg="worn prongs holding a stone">Worn prongs</button>
-            <button class="opt" type="button" aria-pressed="false" data-msg="a broken clasp">Broken clasp</button>
-            <button class="opt" type="button" aria-pressed="false" data-msg="a piece that needs soldering">Soldering</button>
-            <button class="opt" type="button" aria-pressed="false" data-msg="a piece that needs cleaning and polishing">Cleaning and polish</button>
-            <button class="opt" type="button" aria-pressed="false" data-msg="something else I'd like you to look at">Something else</button>
+  <section class="fix" id="repairs"><div class="in">
+    <img src="img/ring-bench.jpg" width="900" height="1200" alt="A ring with a large yellow stone held over the jeweler's workbench">
+    <div>
+      <h2>Repairs at J's, up the stairs</h2>
+      <p>Our jeweler has worked in Nassau for 10 years, in gold, silver and platinum. You talk directly to the person who does the work.</p>
+      <div class="ask">
+        <h3>What needs fixing?</h3>
+        <div class="opts" role="group" aria-label="Type of repair">
+          <button class="opt" type="button" aria-pressed="false" data-msg="a ring that needs resizing">Ring too big or small</button>
+          <button class="opt" type="button" aria-pressed="false" data-msg="a broken chain">Broken chain</button>
+          <button class="opt" type="button" aria-pressed="false" data-msg="a loose or missing stone">Loose or missing stone</button>
+          <button class="opt" type="button" aria-pressed="false" data-msg="worn prongs holding a stone">Worn prongs</button>
+          <button class="opt" type="button" aria-pressed="false" data-msg="a broken clasp">Broken clasp</button>
+          <button class="opt" type="button" aria-pressed="false" data-msg="a piece that needs soldering">Soldering</button>
+          <button class="opt" type="button" aria-pressed="false" data-msg="a piece that needs cleaning and polishing">Cleaning and polish</button>
+          <button class="opt" type="button" aria-pressed="false" data-msg="something else I'd like you to look at">Something else</button>
           </div>
-          <div class="preview" id="preview" aria-live="polite">Hi, I have a piece I'd like you to look at.</div>
-          <a class="btn btn-wa" id="send" href="https://wa.me/12424381852" target="_blank" rel="noopener">Send on WhatsApp</a>
-        </div>
+        <p class="msg" id="msg" aria-live="polite">Hi, I have a piece I'd like you to look at.</p>
+        <a class="btn blue send" id="send" href="https://wa.me/12424381852?text=" target="_blank" rel="noopener">Send this on WhatsApp</a>
       </div>
     </div>
-  </section>
+  </div></section>
+
+  <section class="custom" id="custom"><div class="in">
+    <div>
+      <h2>Wear a name, a face or a memory</h2>
+      <p>Send us a photo or a sketch of the pendant you have in mind. The jeweler will tell you what can be done and what it would cost.</p>
+      <div class="acts"><a class="btn blue" href="https://wa.me/12424381852?text=Hi%2C%20I%20have%20an%20idea%20for%20a%20custom%20pendant.%20I%27ll%20send%20you%20a%20photo." target="_blank" rel="noopener">Send your idea</a></div>
+    </div>
+    <div class="pic"><img src="img/pendant-portrait.webp" width="705" height="955" loading="lazy" alt="Round pendant set with clear stones, with two people in colored enamel and a small house on top"></div>
+  </div></section>
 
   <section class="shop" id="shop">
-    <div class="wrap">
-      <div>
-        <h2>The shop downstairs</h2>
-        <p>Walk in at street level and you're in Sapphire, a piece of Colombia on Bay Street, a short walk from the cruise port.</p>
-        <ul class="goods">
-          <li><strong>100% genuine leather</strong>Handbags, wallets, shoes and jackets made in Colombia, a country known for its leatherwork. Real leather that softens with use instead of peeling.</li>
-          <li><strong>Jewelry and collectible coins</strong>Pieces chosen by a jeweler, and checked by one before they go in the case.</li>
-          <li><strong>Sunglasses, and much more</strong>Ask us. If we don't have it, we'll tell you who does.</li>
-        </ul>
+    <div class="in">
+      <h2>In the shop today</h2>
+      <p>Chains, coins, watches and earrings in the cases. Tap a piece to ask us about it.</p>
+      <ul class="objs">
+      <li><a href="https://wa.me/12424381852?text=Hi%2C%20I%20saw%20the%20golden%20flowers%20on%20your%20website.%20Is%20it%20still%20available%2C%20and%20how%20much%20is%20it%3F" target="_blank" rel="noopener"><span class="obj"><img src="img/flowers.webp" alt="Cluster of three large gold-colored flowers with white edges" loading="lazy" class="o-flowers"></span><b>Golden flowers</b><span>Ask the price</span></a></li>
+      <li><a href="https://wa.me/12424381852?text=Hi%2C%20I%20saw%20the%20big%20coin%20pendant%20on%20your%20website.%20Is%20it%20still%20available%2C%20and%20how%20much%20is%20it%3F" target="_blank" rel="noopener"><span class="obj"><img src="img/coin-big.webp" alt="Large gold-colored one dollar coin pendant" loading="lazy" class="o-coin-big"></span><b>Coin pendant</b><span>Ask the price</span></a></li>
+      <li><a href="https://wa.me/12424381852?text=Hi%2C%20I%20saw%20the%20black%20and%20gold%20watch%20on%20your%20website.%20Is%20it%20still%20available%2C%20and%20how%20much%20is%20it%3F" target="_blank" rel="noopener"><span class="obj"><img src="img/watch.webp" alt="Two-tone chronograph watch with a black dial" loading="lazy" class="o-watch"></span><b>Chronograph</b><span>Ask the price</span></a></li>
+      <li><a href="https://wa.me/12424381852?text=Hi%2C%20I%20saw%20the%20zodiac%20coin%20pendant%20on%20your%20website.%20Is%20it%20still%20available%2C%20and%20how%20much%20is%20it%3F" target="_blank" rel="noopener"><span class="obj"><img src="img/coin-zodiac.webp" alt="Silver-colored coin with twelve zodiac animals in a rope frame" loading="lazy" class="o-coin-zodiac"></span><b>Zodiac pendant</b><span>Ask the price</span></a></li>
+      </ul>
+      <div class="pics">
+        <figure><img src="img/bracelets.jpg" width="1162" height="795" loading="lazy" alt="A full roll of silver and gold-colored chain bracelets in the display case"><figcaption><b>Chain bracelets,</b> thin to heavy, silver and gold colors</figcaption></figure>
+        <figure><img src="img/hoop.jpg" width="770" height="1027" loading="lazy" alt="Small hoop earring with a round blue stone, being worn"><figcaption><b>Hoops</b> with a blue stone</figcaption></figure>
       </div>
-      <div class="arch">
-        <img src="img/shop.jpg" alt="Inside the Sapphire shop: jewelry cases, a wall of sunglasses and leather bags" width="900" height="1200" loading="lazy">
+      <div class="leather">
+        <h2>Leather from Colombia</h2>
+        <p>Handbags, wallets, shoes and jackets in genuine leather, made in Colombia. You'll also find dresses, shirts, sandals and souvenirs to take home.</p>
       </div>
+    </div>
+    <div class="sun">
+      <img src="img/sunglasses.jpg" width="1512" height="1080" loading="lazy" alt="Sunglasses held up in front of a cruise ship docked in Nassau">
+      <div><div class="in" style="position:static;padding-top:0"><h2>Left your sunglasses on the ship?</h2><p>We have a whole wall of them, with a $12 rack.</p></div></div>
     </div>
   </section>
 
-  <section class="find" id="find">
-    <div class="wrap">
-      <h2>How to find us</h2>
-      <p>We're inside the International Bazaar on Bay Street, a short walk from the cruise port.</p>
-      <ol class="steps">
-        <li>
-          <div class="arch"><img src="img/lane.jpg" alt="A lane inside the International Bazaar, with orange, blue and pink buildings and a stone-paved walkway" width="900" height="1200" loading="lazy"></div>
-          <h3>Walk into the International Bazaar</h3>
-          <p>Enter the Bazaar from Bay Street and follow the painted lanes. From our door you can see the Loaded Clam sports bar.</p>
-        </li>
-        <li>
-          <div class="arch"><img src="img/sign.jpg" alt="The Sapphire sign on a mint-green wall, listing jewelry repairs, leather bags and shoes, jewelry and coins" width="900" height="1200" loading="lazy"></div>
-          <h3>Look for the mint-green building</h3>
-          <p>The Sapphire sign with the flowers is on the wall next to the entrance.</p>
-        </li>
-        <li>
-          <div class="arch"><img src="img/storefront.jpg" alt="The open front of the shop, with the J's Jewelry Repairs Upstairs sign beside it" width="900" height="1200" loading="lazy"></div>
-          <h3>Shop downstairs, repairs upstairs</h3>
-          <p>Come in for the shop, or follow the red "Upstairs" sign to the workshop.</p>
-        </li>
-      </ol>
-    </div>
-  </section>
+  <section class="find" id="find"><div class="in">
+    <h2>How to find us</h2>
+    <ol>
+      <li><img src="img/lane.jpg" width="900" height="1200" loading="lazy" alt="Stone lane between orange, blue and mint buildings in the International Bazaar"><b>1. Walk into the International Bazaar</b>Enter from Bay Street and follow the painted lane.</li>
+      <li><img src="img/sign.jpg" width="900" height="1200" loading="lazy" alt="Sapphire sign with flowers on a mint-green wall"><b>2. Look for the mint-green wall</b>Our sign with the flowers is next to the entrance.</li>
+      <li><img src="img/storefront.jpg" width="900" height="1200" loading="lazy" alt="Open shop entrance with the J's Jewelry Repairs Upstairs sign beside it"><b>3. Shop below, repairs above</b>For the jeweler, follow the red "Upstairs" sign.</li>
+    </ol>
+    <p class="clam">Using a map? Go to <a href="https://www.google.com/maps/search/?api=1&amp;query=The%20Bearded%20Clam%20Sports%20Bar%20Nassau&amp;query_place_id=ChIJidSp-wR9L4kRVm50jXwiEnY" target="_blank" rel="noopener">The Bearded Clam sports bar</a>. You can see it from our door.</p>
+  </div></section>
 </main>
 
-<footer class="contact">
-  <div class="wrap">
-    <p class="wordmark">Sapphire</p>
-    <p>WhatsApp or call <a href="tel:+12424381852"><strong>242-438-1852</strong></a><br>Inside the International Bazaar, Bay Street, Nassau<br>A short walk from the cruise port</p>
-    <div class="cta">
-      <a class="btn btn-wa" href="https://wa.me/12424381852?text=Hi%2C%20I%20have%20a%20piece%20I%27d%20like%20you%20to%20look%20at." target="_blank" rel="noopener">Message us on WhatsApp</a>
-    </div>
-    <p class="fine">Sapphire and J's Jewelry Repairs, Nassau, The Bahamas</p>
+<footer><div class="in">
+  <div>
+    <div class="logo">Sapphire</div>
+    <p>International Bazaar, Bay Street, Nassau<br>Open every day from 9 am<br><a href="tel:+12424381852">242-438-1852</a></p>
+    <p><a href="https://search.google.com/local/writereview?placeid=ChIJr4WUR699L4kRDRexbfd5I5E" target="_blank" rel="noopener">Leave us a review on Google</a></p>
   </div>
-</footer>
+  <div class="acts"><a class="btn gold" href="https://wa.me/12424381852?text=Hi%2C%20I%27m%20on%20your%20website%20and%20have%20a%20question." target="_blank" rel="noopener">Message us on WhatsApp</a></div>
+</div></footer>
+
+<div class="bar" id="bar"><a class="btn blue" href="https://wa.me/12424381852?text=Hi%2C%20I%27m%20on%20your%20website%20and%20have%20a%20question." target="_blank" rel="noopener">WhatsApp</a><a class="btn" style="background:var(--mint-2)" href="#find">Find us</a></div>
 
 <script>
 (function(){
-  var opts=document.querySelectorAll('.opt');
-  var preview=document.getElementById('preview');
-  var send=document.getElementById('send');
-  function setMsg(text){
-    preview.textContent=text;
-    send.href='https://wa.me/12424381852?text='+encodeURIComponent(text);
+  var o=document.querySelectorAll('.opt'),m=document.getElementById('msg'),s=document.getElementById('send'),bar=document.getElementById('bar');
+  function set(t){m.textContent=t;s.href='https://wa.me/12424381852?text='+encodeURIComponent(t)}
+  set(m.textContent);
+  o.forEach(function(b){b.addEventListener('click',function(){
+    o.forEach(function(x){x.setAttribute('aria-pressed','false')});b.setAttribute('aria-pressed','true');
+    set("Hi, I have "+b.dataset.msg+". Can you take a look? I'll send a photo.");
+  })});
+  if('IntersectionObserver' in window){
+    var h=true,f=false,u=function(){bar.classList.toggle('on',!h&&!f)};
+    new IntersectionObserver(function(e){h=e[0].isIntersecting;u()}).observe(document.querySelector('.hero'));
+    new IntersectionObserver(function(e){f=e[0].isIntersecting;u()}).observe(document.querySelector('footer'));
   }
-  setMsg(preview.textContent);
-  opts.forEach(function(b){
-    b.addEventListener('click',function(){
-      opts.forEach(function(o){o.setAttribute('aria-pressed','false')});
-      b.setAttribute('aria-pressed','true');
-      setMsg("Hi, I have "+b.dataset.msg+". Can you take a look? I'll send a photo.");
-    });
-  });
 })();
 </script>
 </body>

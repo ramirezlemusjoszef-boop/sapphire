@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Sapphire, jewelry and repairs in the International Bazaar, Nassau</title>
-<meta name="description" content="A jewelry shop with its own jeweler upstairs. Repairs in gold, silver and platinum, plus chains, watches, sunglasses and Colombian leather. International Bazaar, Bay Street, about 5 minutes on foot from the cruise port.">
+<meta name="description" content="A jewelry shop with its own jeweler upstairs. Repairs in gold, silver and platinum, plus chains, watches, handbags, sunglasses and Colombian leather. International Bazaar, Bay Street, about 5 minutes on foot from the cruise port.">
 <meta property="og:title" content="Sapphire, International Bazaar, Nassau">
 <meta property="og:description" content="A jewelry shop with its own jeweler upstairs.">
 <meta property="og:image" content="https://sapphire-jmk4.onrender.com/img/ring-bench.jpg">
@@ -84,6 +84,14 @@ p{max-width:54ch;text-wrap:pretty}
 .sun div{position:absolute;left:0;right:0;top:0;padding-top:clamp(28px,4vw,56px)}
 .sun p{margin-top:12px;font-size:1.125rem;max-width:36ch}
 
+.bags{padding-top:clamp(24px,4vw,48px)}
+.bags p{margin-top:18px}
+.bags img{width:100%;height:clamp(300px,46vw,760px);object-fit:cover;object-position:50% 60%;margin-top:36px}
+.bags .acts{margin-block:28px clamp(56px,7vw,96px)}
+.wall{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);align-items:center;background:var(--mint-2)}
+.wall img{width:100%;height:clamp(560px,66vw,980px);object-fit:cover;object-position:50% 20%}
+.wall div{padding:clamp(40px,6vw,88px) var(--pad)}.wall p{margin-top:18px}
+
 /* find */
 .find{padding-block:clamp(64px,9vw,120px)}
 .find ol{list-style:none;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(18px,2.500vw,32px);margin-top:40px}
@@ -106,7 +114,8 @@ footer .acts{margin:0}
   .custom .pic{order:-1}.custom img{width:min(74%,320px)}
   .objs{grid-template-columns:1fr 1fr;gap:30px 12px}.obj{height:210px}
   .obj img{max-height:195px}.obj .o-flowers{max-height:none;width:min(100%,170px)}.obj .o-coin-big{max-height:175px}.obj .o-coin-zodiac{max-height:155px}
-  .pics{grid-template-columns:1fr}
+  .pics,.wall{grid-template-columns:1fr}
+  .wall img{height:auto}
   .find ol{grid-template-columns:1fr;gap:36px}
   .leather{gap:18px}
   .sun{background:#3581db;display:flex;flex-direction:column-reverse}.sun div{position:static;padding-block:36px 4px}.sun div .in{padding-bottom:0}.sun img{height:auto}
@@ -189,9 +198,21 @@ footer .acts{margin:0}
         <p>Handbags, wallets, shoes and jackets in genuine leather, made in Colombia. You'll also find dresses, shirts, sandals and souvenirs to take home.</p>
       </div>
     </div>
+    <div class="bags" id="bags">
+      <div class="in">
+        <h2>Evening bags that sparkle</h2>
+        <p>Silver, white, and black with gold. Tell us which one you like and we'll send you the price.</p>
+      </div>
+      <img src="bags-evening.jpg" width="1512" height="645" loading="lazy" alt="Glass shelf with four evening bags covered in clear stones and studs, in silver, white, and black with gold">
+      <div class="in"><div class="acts"><a class="btn blue" href="https://wa.me/12424381852?text=Hi%2C%20I%20saw%20the%20evening%20bags%20on%20your%20website.%20Which%20ones%20do%20you%20have%2C%20and%20how%20much%20are%20they%3F" target="_blank" rel="noopener">Ask about the bags</a></div></div>
+    </div>
     <div class="sun">
       <img src="img/sunglasses.jpg" width="1512" height="1080" loading="lazy" alt="Sunglasses held up in front of a cruise ship docked in Nassau">
-      <div><div class="in" style="position:static;padding-top:0"><h2>Left your sunglasses on the ship?</h2><p>We have a whole wall of them, with a $12 rack.</p></div></div>
+      <div><div class="in" style="position:static;padding-top:0"><h2>Left your sunglasses on the ship?</h2><p>We have a whole wall of them, five minutes from the port.</p></div></div>
+    </div>
+    <div class="wall">
+      <img src="sunglasses-wall.jpg" width="810" height="1215" loading="lazy" alt="Wall rack with dozens of sunglasses in many shapes and colors, with a handwritten sign that says 1 x 12 dollars">
+      <div><h2>Any pair on this wall, $12</h2><p>Dark, pink, yellow or blue. There's a mirror right beside them, so come in and try a few on.</p><div class="acts" style="padding:0"><a class="btn blue" href="#find">How to find us</a></div></div>
     </div>
   </section>
 

@@ -1,0 +1,7 @@
+SAPPHIRE — SITIO WEB ACTUALIZADO
+
+1. Descarga y extrae el archivo ZIP en una carpeta.
+2. Abre el archivo index.html con Chrome, Edge, Firefox o Safari.
+3. No separes la carpeta img del index.html: contiene las fotos que utiliza la página.
+
+La página se adapta a computadoras y celulares. Los botones de contacto y WhatsApp conservan el número que ya aparecía en el sitio original.

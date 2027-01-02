@@ -1,519 +1,109 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <meta name="theme-color" content="#101d34">
-  <title>Sapphire | Jewelry, handbags & repairs in Nassau</title>
-  <meta name="description" content="Discover jewelry, Bahamian coin pendants, handbags and sunglasses at Sapphire in the International Bazaar, Bay Street, Nassau. Jewelry repairs upstairs at J's.">
-  <meta property="og:title" content="Sapphire | Nassau, Bahamas">
-  <meta property="og:description" content="Jewelry, handbags, sunglasses and jewelry repairs in the International Bazaar, Nassau.">
-  <meta property="og:image" content="img/hero-handbag.webp">
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Cpath d='M20 3 36 14 20 37 4 14Z' fill='%23d7b66d'/%3E%3Cpath d='M4 14h32M12 8l8 29 8-29' fill='none' stroke='%23101d34' stroke-width='1.5'/%3E%3C/svg%3E">
-  <style>
-    :root {
-      --navy: #101d34;
-      --navy-2: #182b49;
-      --ink: #1e293b;
-      --muted: #697386;
-      --cream: #f7f4ee;
-      --paper: #fffefa;
-      --gold: #d7b66d;
-      --gold-dark: #9d7938;
-      --sage: #e5ece6;
-      --line: rgba(16,29,52,.14);
-      --pad: clamp(22px, 5vw, 76px);
-      --max: 1400px;
-    }
-    * { box-sizing: border-box; margin: 0; padding: 0; }
-    html { scroll-behavior: smooth; scroll-padding-top: 90px; -webkit-text-size-adjust: 100%; }
-    body { color: var(--ink); background: var(--paper); font: 400 16px/1.65 Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; }
-    img { display: block; max-width: 100%; }
-    a { color: inherit; }
-    button { font: inherit; }
-    :focus-visible { outline: 3px solid var(--gold); outline-offset: 4px; }
-    .wrap { width: min(100% - 2 * var(--pad), var(--max)); margin-inline: auto; }
-    .eyebrow { color: var(--gold-dark); font-size: .73rem; font-weight: 800; letter-spacing: .19em; line-height: 1.4; text-transform: uppercase; }
-    h1, h2, h3 { font-family: Georgia, "Times New Roman", serif; font-weight: 400; line-height: 1.08; text-wrap: balance; }
-    h1 { font-size: clamp(3rem, 6vw, 6.2rem); letter-spacing: -.045em; }
-    h2 { font-size: clamp(2.35rem, 4vw, 4.35rem); letter-spacing: -.035em; }
-    h3 { font-size: clamp(1.5rem, 2vw, 2rem); }
-    p { max-width: 62ch; text-wrap: pretty; }
-    .section { padding-block: clamp(76px, 9vw, 132px); }
-    .section-head { max-width: 720px; margin-bottom: 42px; }
-    .section-head .eyebrow { margin-bottom: 17px; }
-    .section-head p { color: var(--muted); margin-top: 18px; font-size: 1.05rem; }
-    .btn { display: inline-flex; min-height: 52px; align-items: center; justify-content: center; gap: 10px; padding: 0 25px; border: 1px solid transparent; border-radius: 2px; text-decoration: none; font-size: .87rem; font-weight: 750; letter-spacing: .035em; transition: background .2s ease, color .2s ease, border-color .2s ease, transform .2s ease; }
-    .btn:hover { transform: translateY(-2px); }
-    .btn-gold { background: var(--gold); color: var(--navy); }
-    .btn-gold:hover { background: #e6c983; }
-    .btn-outline { color: #fff; border-color: rgba(255,255,255,.52); background: transparent; }
-    .btn-outline:hover { background: rgba(255,255,255,.1); }
-    .btn-dark { background: var(--navy); color: #fff; }
-    .btn-dark:hover { background: var(--navy-2); }
-    .arrow { font-size: 1.15em; line-height: 1; }
-
-    /* Navigation */
-    .site-header { position: absolute; z-index: 20; inset: 0 0 auto; color: #fff; border-bottom: 1px solid rgba(255,255,255,.17); }
-    .nav { min-height: 82px; display: flex; align-items: center; justify-content: space-between; gap: 30px; }
-    .brand { text-decoration: none; color: #fff; font: italic 2.35rem/1 Georgia, serif; letter-spacing: -.06em; }
-    .nav-links { display: flex; align-items: center; gap: clamp(17px, 2.6vw, 38px); list-style: none; }
-    .nav-links a { color: rgba(255,255,255,.88); text-decoration: none; font-size: .78rem; font-weight: 750; letter-spacing: .08em; text-transform: uppercase; transition: color .2s ease; }
-    .nav-links a:hover { color: var(--gold); }
-    .nav-contact { color: var(--navy) !important; background: var(--gold); padding: 13px 17px; }
-    .menu-toggle { display: none; width: 46px; height: 46px; color: #fff; border: 1px solid rgba(255,255,255,.4); background: transparent; border-radius: 0; cursor: pointer; font-size: 1.35rem; }
-
-    /* Hero */
-    .hero { position: relative; overflow: hidden; min-height: 760px; color: #fff; background: radial-gradient(70% 80% at 78% 47%, #263e60 0%, var(--navy-2) 45%, var(--navy) 100%); }
-    .hero:after { content: ""; position: absolute; width: 55vw; height: 55vw; max-width: 820px; max-height: 820px; right: -17vw; bottom: -42vw; border: 1px solid rgba(215,182,109,.22); border-radius: 50%; box-shadow: 0 0 0 42px rgba(215,182,109,.035), 0 0 0 90px rgba(215,182,109,.025); pointer-events: none; }
-    .hero-grid { position: relative; z-index: 1; min-height: 760px; padding-top: 125px; display: grid; grid-template-columns: minmax(0, .95fr) minmax(0, 1.05fr); align-items: center; gap: clamp(40px, 7vw, 100px); }
-    .hero-copy { padding-block: 66px 90px; }
-    .hero-copy .eyebrow { color: var(--gold); margin-bottom: 26px; }
-    .hero-copy h1 { max-width: 650px; }
-    .hero-copy .intro { max-width: 480px; margin-top: 28px; color: #d5deeb; font-size: clamp(1.05rem, 1.3vw, 1.2rem); }
-    .hero-actions { display: flex; flex-wrap: wrap; gap: 13px; margin-top: 36px; }
-    .hero-note { display: flex; align-items: center; gap: 14px; margin-top: 44px; color: #c5cfde; font-size: .85rem; letter-spacing: .03em; }
-    .hero-note:before { content: ""; width: 42px; height: 1px; background: var(--gold); }
-    .hero-visual { position: relative; width: 100%; max-width: 620px; justify-self: end; padding: 0 0 55px 30px; }
-    .hero-photo { width: 100%; height: min(64vw, 610px); min-height: 460px; object-fit: cover; object-position: center; border: 1px solid rgba(255,255,255,.24); box-shadow: 0 28px 80px rgba(0,0,0,.24); }
-    .hero-visual:before { content: ""; position: absolute; top: -22px; left: 8px; width: 46%; height: 46%; border-top: 1px solid var(--gold); border-left: 1px solid var(--gold); opacity: .8; }
-    .hero-caption { position: absolute; left: 0; bottom: 0; display: flex; align-items: center; gap: 18px; max-width: 310px; padding: 20px 24px; background: var(--cream); color: var(--navy); box-shadow: 0 15px 35px rgba(0,0,0,.16); }
-    .hero-caption .caption-mark { color: var(--gold-dark); font: 2.1rem/1 Georgia,serif; }
-    .hero-caption span:last-child { font-size: .8rem; font-weight: 750; letter-spacing: .09em; line-height: 1.4; text-transform: uppercase; }
-
-    /* Trust strip */
-    .trust-strip { background: var(--cream); border-bottom: 1px solid var(--line); }
-    .trust-grid { display: grid; grid-template-columns: repeat(3, 1fr); }
-    .trust-item { display: flex; align-items: center; justify-content: center; gap: 14px; min-height: 96px; padding: 18px; color: var(--navy); text-align: center; }
-    .trust-item + .trust-item { border-left: 1px solid var(--line); }
-    .trust-icon { color: var(--gold-dark); font: 1.65rem/1 Georgia,serif; }
-    .trust-item strong { display: block; font-size: .84rem; letter-spacing: .05em; text-transform: uppercase; }
-    .trust-item small { display: block; margin-top: 2px; color: var(--muted); font-size: .78rem; }
-
-    /* Coins */
-    .coins { background: var(--paper); }
-    .split { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); align-items: center; gap: clamp(38px, 8vw, 120px); }
-    .image-frame { position: relative; background: var(--cream); padding: 17px; }
-    .image-frame img { width: 100%; height: clamp(420px, 52vw, 680px); object-fit: cover; }
-    .frame-label { position: absolute; right: -20px; bottom: 42px; padding: 17px 22px; color: var(--navy); background: var(--gold); font-size: .78rem; font-weight: 800; letter-spacing: .11em; text-transform: uppercase; }
-    .split-copy .eyebrow { margin-bottom: 18px; }
-    .split-copy p { color: var(--muted); margin-top: 22px; }
-    .price { margin-top: 24px; color: var(--navy); font: 2rem/1.2 Georgia,serif; }
-    .price small { color: var(--muted); font: 500 .78rem/1.3 ui-sans-serif,system-ui,sans-serif; }
-
-    /* Bags */
-    .bags { background: var(--cream); }
-    .bags .section-head { margin-bottom: 36px; }
-    .product-grid { display: grid; grid-template-columns: repeat(4, minmax(0,1fr)); gap: 16px; }
-    .product-card { min-width: 0; background: #fff; text-decoration: none; display: flex; flex-direction: column; border: 1px solid rgba(16,29,52,.06); transition: transform .25s ease, box-shadow .25s ease; }
-    .product-card:hover { transform: translateY(-5px); box-shadow: 0 18px 35px rgba(16,29,52,.1); }
-    .product-image { height: clamp(230px, 28vw, 370px); display: grid; place-items: center; overflow: hidden; background: #eee9e1; }
-    .product-image img { width: 100%; height: 100%; object-fit: cover; transition: transform .45s ease; }
-    .product-image.cutout { background: linear-gradient(145deg, #f5f0e8, #e9e1d5); }
-    .product-image.cutout img { object-fit: contain; padding: 12px; }
-    .product-card:hover .product-image img { transform: scale(1.035); }
-    .product-meta { display: flex; flex-direction: column; gap: 7px; padding: 20px 19px 22px; }
-    .product-meta strong { color: var(--navy); font: 1.32rem/1.2 Georgia,serif; }
-    .product-meta span { color: var(--muted); font-size: .8rem; }
-    .product-meta i { color: var(--gold-dark); font-size: .78rem; font-style: normal; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; margin-top: 5px; }
-
-    /* Jewellery */
-    .jewelry { background: var(--paper); }
-    .jewelry-head { display: flex; align-items: end; justify-content: space-between; gap: 24px; margin-bottom: 38px; }
-    .jewelry-head .section-head { margin: 0; }
-    .jewelry-mosaic { display: grid; grid-template-columns: 1.12fr .88fr 1fr; grid-template-rows: 260px 260px; gap: 14px; }
-    .jewelry-mosaic figure { position: relative; overflow: hidden; background: var(--cream); }
-    .jewelry-mosaic figure:first-child { grid-row: span 2; }
-    .jewelry-mosaic figure:nth-child(4) { grid-column: 2 / 4; }
-    .jewelry-mosaic img { width: 100%; height: 100%; object-fit: cover; transition: transform .5s ease; }
-    .jewelry-mosaic figure:hover img { transform: scale(1.035); }
-    .photo-label { position: absolute; left: 15px; bottom: 15px; padding: 9px 13px; color: var(--navy); background: rgba(255,254,250,.94); font-size: .72rem; font-weight: 800; letter-spacing: .1em; text-transform: uppercase; }
-    .jewelry-foot { display: flex; align-items: center; justify-content: space-between; gap: 22px; margin-top: 28px; }
-    .jewelry-foot p { color: var(--muted); }
-
-    /* Sunglasses */
-    .sunglasses { color: #fff; background: #203a43; }
-    .sunglasses-grid { display: grid; grid-template-columns: .85fr 1.15fr; gap: clamp(36px, 7vw, 100px); align-items: center; }
-    .sunglasses .eyebrow { color: var(--gold); margin-bottom: 18px; }
-    .sunglasses h2 { max-width: 550px; }
-    .sunglasses p { margin-top: 22px; color: #d3dfdc; }
-    .sunglasses .price { color: var(--gold); }
-    .sun-photo { position: relative; }
-    .sun-photo img { width: 100%; height: clamp(430px, 50vw, 650px); object-fit: cover; object-position: center; }
-    .sun-photo:after { content: ""; position: absolute; inset: 14px -14px -14px 14px; border: 1px solid rgba(215,182,109,.65); pointer-events: none; }
-    .sunglasses .btn { margin-top: 28px; }
-
-    /* Repairs */
-    .repairs { background: var(--sage); }
-    .repairs-grid { display: grid; grid-template-columns: .92fr 1.08fr; gap: clamp(42px, 8vw, 112px); align-items: center; }
-    .repair-photos { display: grid; grid-template-columns: 1fr 1fr; gap: 13px; align-items: start; }
-    .repair-photos img { width: 100%; height: clamp(280px, 36vw, 480px); object-fit: cover; }
-    .repair-photos img:nth-child(2) { margin-top: 52px; }
-    .repairs .eyebrow { margin-bottom: 18px; }
-    .repairs p { margin-top: 19px; color: #596a65; }
-    .repair-list { display: flex; flex-wrap: wrap; gap: 9px; margin-top: 26px; list-style: none; }
-    .repair-list li { padding: 9px 13px; border: 1px solid rgba(16,29,52,.16); background: rgba(255,255,255,.44); color: var(--navy); font-size: .8rem; font-weight: 650; }
-    .repairs .btn { margin-top: 29px; }
-
-    /* Visit */
-    .visit { background: var(--cream); }
-    .visit .section-head { margin-bottom: 35px; }
-    .visit-grid { display: grid; grid-template-columns: 1.05fr .95fr 1fr; gap: 14px; }
-    .visit-card { background: #fff; }
-    .visit-card img { width: 100%; height: clamp(230px, 27vw, 350px); object-fit: cover; }
-    .visit-card div { padding: 20px 19px 23px; }
-    .visit-card b { display: block; color: var(--navy); font: 1.3rem/1.2 Georgia,serif; }
-    .visit-card p { color: var(--muted); margin-top: 8px; font-size: .88rem; }
-    .directions-note { display: flex; justify-content: space-between; align-items: center; gap: 25px; margin-top: 34px; padding: 23px 26px; background: var(--navy); color: #fff; }
-    .directions-note p { color: #d7deea; font-size: .9rem; }
-    .directions-note a { color: var(--gold); font-weight: 750; text-decoration-thickness: 1px; text-underline-offset: 4px; white-space: nowrap; }
-
-    /* Footer */
-    .footer { background: var(--navy); color: #fff; padding-block: 72px 34px; }
-    .footer-main { display: grid; grid-template-columns: 1.1fr .9fr .85fr; gap: 45px; padding-bottom: 56px; }
-    .footer-brand { font: italic clamp(3.3rem, 7vw, 5.7rem)/.95 Georgia,serif; letter-spacing: -.07em; }
-    .footer p { margin-top: 18px; color: #cbd5e1; font-size: .91rem; }
-    .footer h3 { color: var(--gold); font: 800 .75rem/1.3 ui-sans-serif,system-ui,sans-serif; letter-spacing: .16em; text-transform: uppercase; }
-    .footer-links { display: flex; flex-direction: column; align-items: flex-start; gap: 10px; margin-top: 19px; }
-    .footer a { color: #f8f4e9; text-decoration-color: rgba(215,182,109,.6); text-underline-offset: 4px; }
-    .footer .btn { margin-top: 19px; color: var(--navy); text-decoration: none; }
-    .footer-bottom { display: flex; justify-content: space-between; gap: 20px; padding-top: 23px; border-top: 1px solid rgba(255,255,255,.16); color: #aebaca; font-size: .75rem; }
-    .footer-bottom a { color: #d9c28e; }
-
-    /* Mobile action bar and lightbox */
-    .mobile-bar { display: none; }
-    .lightbox { position: fixed; z-index: 100; inset: 0; display: none; align-items: center; justify-content: center; padding: 28px; background: rgba(5,12,24,.92); }
-    .lightbox.open { display: flex; }
-    .lightbox img { max-width: min(92vw, 1200px); max-height: 86vh; object-fit: contain; box-shadow: 0 25px 70px rgba(0,0,0,.35); }
-    .lightbox-close { position: absolute; top: 20px; right: 25px; width: 48px; height: 48px; border: 1px solid rgba(255,255,255,.5); color: #fff; background: transparent; font-size: 1.8rem; cursor: pointer; }
-    [data-lightbox] { cursor: zoom-in; }
-
-    @media (max-width: 980px) {
-      .nav-links { gap: 14px; }
-      .nav-links a { font-size: .7rem; }
-      .nav-contact { padding: 11px 13px; }
-      .hero-grid { gap: 35px; }
-      .product-grid { grid-template-columns: repeat(2, minmax(0,1fr)); }
-      .product-image { height: clamp(270px, 42vw, 430px); }
-      .jewelry-mosaic { grid-template-rows: 220px 220px; }
-      .footer-main { grid-template-columns: 1fr 1fr; }
-      .footer-main > div:first-child { grid-column: 1 / -1; }
-    }
-    @media (max-width: 700px) {
-      html { scroll-padding-top: 70px; }
-      .site-header { position: absolute; }
-      .nav { min-height: 70px; }
-      .brand { font-size: 2.1rem; }
-      .menu-toggle { display: inline-grid; place-items: center; }
-      .nav-links { display: none; position: absolute; top: 70px; left: 0; right: 0; padding: 12px var(--pad) 24px; background: var(--navy); border-top: 1px solid rgba(255,255,255,.14); flex-direction: column; align-items: stretch; gap: 0; }
-      .nav-links.open { display: flex; }
-      .nav-links li { border-bottom: 1px solid rgba(255,255,255,.1); }
-      .nav-links a { display: block; padding: 14px 0; font-size: .8rem; }
-      .nav-links .nav-contact { display: inline-block; margin-top: 12px; padding: 12px 16px; }
-      .hero, .hero-grid { min-height: 0; }
-      .hero-grid { display: flex; flex-direction: column; align-items: stretch; gap: 0; padding-top: 130px; }
-      .hero-copy { padding: 30px 0 35px; }
-      h1 { font-size: clamp(3.05rem, 13vw, 4.5rem); }
-      .hero-copy .intro { margin-top: 18px; }
-      .hero-actions { margin-top: 25px; }
-      .hero-note { margin-top: 28px; }
-      .hero-visual { max-width: none; padding: 0 0 42px 12px; }
-      .hero-photo { height: 108vw; min-height: 350px; max-height: 520px; }
-      .hero-caption { left: -3px; padding: 15px 18px; max-width: 265px; }
-      .trust-grid { grid-template-columns: 1fr; padding-block: 8px; }
-      .trust-item { min-height: 72px; justify-content: flex-start; padding-inline: 7px; }
-      .trust-item + .trust-item { border-left: 0; border-top: 1px solid var(--line); }
-      .trust-icon { width: 36px; text-align: center; }
-      .section { padding-block: 70px; }
-      .split, .sunglasses-grid, .repairs-grid { grid-template-columns: 1fr; }
-      .split { gap: 42px; }
-      .split .image-frame { order: 2; }
-      .image-frame { padding: 10px; }
-      .image-frame img { height: 105vw; max-height: 520px; }
-      .frame-label { right: -8px; bottom: 28px; }
-      .section-head { margin-bottom: 30px; }
-      .product-grid { gap: 10px; }
-      .product-image { height: 57vw; max-height: 320px; }
-      .product-meta { padding: 15px 13px 17px; }
-      .product-meta strong { font-size: 1.15rem; }
-      .product-meta span { font-size: .74rem; }
-      .jewelry-head { display: block; }
-      .jewelry-head > .btn { margin-top: 22px; }
-      .jewelry-mosaic { grid-template-columns: 1fr 1fr; grid-template-rows: 310px 185px 185px; gap: 9px; }
-      .jewelry-mosaic figure:first-child { grid-row: auto; grid-column: 1 / -1; }
-      .jewelry-mosaic figure:nth-child(4) { grid-column: auto; }
-      .photo-label { left: 9px; bottom: 9px; padding: 7px 9px; font-size: .63rem; }
-      .jewelry-foot { display: block; }
-      .jewelry-foot .btn { margin-top: 20px; }
-      .sunglasses-grid { gap: 38px; }
-      .sun-photo img { height: 108vw; max-height: 560px; }
-      .repair-photos { gap: 8px; }
-      .repair-photos img { height: 70vw; max-height: 390px; }
-      .repair-photos img:nth-child(2) { margin-top: 32px; }
-      .visit-grid { grid-template-columns: 1fr; gap: 12px; }
-      .visit-card { display: grid; grid-template-columns: .9fr 1.1fr; align-items: stretch; }
-      .visit-card img { height: 100%; min-height: 170px; }
-      .visit-card div { padding: 16px 14px; align-self: center; }
-      .visit-card b { font-size: 1.15rem; }
-      .visit-card p { font-size: .78rem; }
-      .directions-note { display: block; padding: 20px; }
-      .directions-note a { display: inline-block; margin-top: 12px; }
-      .footer { padding-block: 58px 100px; }
-      .footer-main { grid-template-columns: 1fr 1fr; gap: 34px 20px; }
-      .footer-main > div:first-child { grid-column: 1 / -1; }
-      .footer-bottom { display: block; line-height: 1.8; }
-      .mobile-bar { position: fixed; z-index: 30; inset: auto 0 0; display: grid; grid-template-columns: 1.2fr 1fr; gap: 8px; padding: 9px 12px calc(9px + env(safe-area-inset-bottom,0px)); background: rgba(255,254,250,.97); box-shadow: 0 -4px 22px rgba(16,29,52,.12); backdrop-filter: blur(12px); }
-      .mobile-bar .btn { min-height: 48px; padding-inline: 12px; font-size: .78rem; }
-    }
-    @media (max-width: 390px) {
-      .product-meta { padding-inline: 10px; }
-      .product-meta strong { font-size: 1.02rem; }
-      .visit-card { grid-template-columns: .85fr 1.15fr; }
-    }
-    @media (prefers-reduced-motion: reduce) {
-      *, *:before, *:after { scroll-behavior: auto !important; transition-duration: .01ms !important; animation-duration: .01ms !important; }
-    }
-  </style>
+<meta charset="utf-8">
+<title>Sapphire Nassau</title>
+<meta name="claude:search" content="Shop website for Sapphire in the International Bazaar, Nassau: coin pendants, handbags, jewelry, $12 sunglasses and jewelry repairs. Visitors turn a ray-traced sapphire, tap coins, bags and jewelry on shelf photos to build a WhatsApp list, see the 50% leather sale, try lens tints, rub a pendant clean and plan the walk back to their ship. Bright yellow street scene of painted Caribbean houses.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Bahamian coin pendants, handbags, jewelry, $12 sunglasses and repairs by José, the jeweler upstairs. In the International Bazaar, Bay Street, Nassau, about five minutes from the cruise port.">
+<meta name="theme-color" content="#ffc31f">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Cpath d='M10 6h20l8 10-18 20L2 16z' fill='%231433b8'/%3E%3Cpath d='M10 6l4 10h12l4-10M2 16h36M14 16l6 20 6-20' fill='none' stroke='%23fff' stroke-width='1.5'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600&family=Young+Serif&display=swap">
+<link rel="stylesheet" href="site.css">
 </head>
 <body>
-  <header class="site-header">
-    <div class="wrap nav">
-      <a class="brand" href="#top" aria-label="Sapphire home">Sapphire</a>
-      <button class="menu-toggle" id="menuToggle" type="button" aria-label="Open navigation" aria-expanded="false">☰</button>
-      <ul class="nav-links" id="navLinks">
-        <li><a href="#coins">Bahamian keepsakes</a></li>
-        <li><a href="#bags">Handbags</a></li>
-        <li><a href="#jewelry">Jewelry</a></li>
-        <li><a href="#sunglasses">Sunglasses</a></li>
-        <li><a href="#repairs">Repairs</a></li>
-        <li><a class="nav-contact" href="https://wa.me/12424381852?text=Hi%2C%20I%27m%20on%20your%20website%20and%20have%20a%20question." target="_blank" rel="noopener">Contact us</a></li>
-      </ul>
-    </div>
-  </header>
+<section class="hero" id="top">
+<header class="top"><a class="brand" href="#top">Sapphire</a>
+<nav aria-label="Main"><a href="#coins">Coins</a><a href="#bags">Handbags</a><a href="#jewelry">Jewelry</a><a href="#sunglasses">Sunglasses</a><a href="#repairs">Repairs</a><a href="#cleaning">Cleaning</a><a href="#visit">Find us</a></nav>
+<a class="btn" href="https://wa.me/12424381852?text=Hi%2C%20I%27m%20on%20your%20website%20and%20have%20a%20question." target="_blank" rel="noopener">WhatsApp</a></header>
+<div class="say"><h1>The little jewel shop in Nassau’s painted Bazaar</h1>
+<p class="lead">Coin pendants, handbags, gold and silver, sunglasses, and José, the jeweler upstairs. In Nassau, about five minutes from the cruise port.</p>
+<div class="acts"><a class="btn" href="#bags">Look in the window</a><a href="#visit">Find the shop</a></div></div>
+<button class="gem" id="gem" type="button" aria-label="Turning sapphire. Press to stop it, drag to turn it"><img src="img/gem.webp" alt="" width="900" height="900"><canvas></canvas></button>
+<svg class="sky" viewBox="0 0 1600 440" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><g id="row"><g><path d="M-20 215h190v205h-190z" fill="var(--teal)"/><path d="M-28 201h206v16h-206z" class="tr"/><path d="M-24 217h198v7h-198z" class="sd"/><path d="M136 215h34v205h-34z" class="sd"/><path d="M44 420V347.0a31.0 31.0 0 0 1 62 0V420z" class="gl" stroke="var(--trim)" stroke-width="6"/><path d="M75.0 320V420M44 376h62" stroke="var(--trim)" stroke-width="3"/><path d="M37 420h76v7h-76z" class="tr"/></g><g><path d="M170 198h200v222h-200z" fill="var(--orange)"/><path d="M170 199c24.0 0 28.000000000000004 -40.0 52.0 -40.0c8.0 -36.0 88.0 -36.0 96.0 0c24.0 0 28.000000000000004 40.0 52.0 40.0z" fill="var(--orange)" stroke="var(--trim)" stroke-width="9"/><path d="M334 198h36v222h-36z" class="sd"/><path d="M186 290V249.0a17.0 17.0 0 0 1 34 0V290z" class="gl" stroke="var(--trim)" stroke-width="6"/><path d="M203.0 236V290M186 266h34" stroke="var(--trim)" stroke-width="3"/><path d="M179 290h48v7h-48z" class="tr"/><path d="M253 290V249.0a17.0 17.0 0 0 1 34 0V290z" class="gl" stroke="var(--trim)" stroke-width="6"/><path d="M270.0 236V290M253 266h34" stroke="var(--trim)" stroke-width="3"/><path d="M246 290h48v7h-48z" class="tr"/><path d="M320 290V249.0a17.0 17.0 0 0 1 34 0V290z" class="gl" stroke="var(--trim)" stroke-width="6"/><path d="M337.0 236V290M320 266h34" stroke="var(--trim)" stroke-width="3"/><path d="M313 290h48v7h-48z" class="tr"/><path d="M188 340h164v80h-164z" class="gl" stroke="var(--trim)" stroke-width="6"/><path d="M176 316h188l10 32h-208z" fill="var(--aw)"/><path d="M176 316h31L201 348h-35z" class="tr"/><path d="M239 316h31L270 348h-35z" class="tr"/><path d="M301 316h31L339 348h-35z" class="tr"/></g><g><path d="M370 235h150v185h-150z" fill="var(--pink)"/><path d="M362 221h166v16h-166z" class="tr"/><path d="M366 237h158v7h-158z" class="sd"/><path d="M493 235h27v185h-27z" class="sd"/><path d="M414 420V347.0a31.0 31.0 0 0 1 62 0V420z" class="gl" stroke="var(--trim)" stroke-width="6"/><path d="M445.0 320V420M414 376h62" stroke="var(--trim)" stroke-width="3"/><path d="M407 420h76v7h-76z" class="tr"/></g><g><path d="M520 195h190v225h-190z" fill="var(--blue)"/><path d="M520 196L615.0 130L710 196z" fill="var(--blue)"/><path d="M615.0 130L710 196h-38z" class="sd"/><path d="M508 201L615.0 124L722 201" fill="none" stroke="var(--trim)" stroke-width="11"/><circle cx="615.0" cy="176" r="12" class="gl" stroke="var(--trim)" stroke-width="5"/><path d="M676 195h34v225h-34z" class="sd"/><path d="M550 229h34v58h-34z" class="gl" stroke="var(--trim)" stroke-width="6"/><path d="M567.0 233V287M550 263h34" stroke="var(--trim)" stroke-width="3"/><path d="M543 287h48v7h-48z" class="tr"/><path d="M533 229h12v58h-12zM589 229h12v58h-12z" class="sh"/><path d="M646 229h34v58h-34z" class="gl" stroke="var(--trim)" stroke-width="6"/><path d="M663.0 233V287M646 263h34" stroke="var(--trim)" stroke-width="3"/><path d="M639 287h48v7h-48z" class="tr"/><path d="M629 229h12v58h-12zM685 229h12v58h-12z" class="sh"/><path d="M538 340h154v80h-154z" class="gl" stroke="var(--trim)" stroke-width="6"/><path d="M526 316h178l10 32h-198z" fill="var(--aw)"/><path d="M526 316h30L549 348h-33z" class="tr"/><path d="M585 316h30L615 348h-33z" class="tr"/><path d="M645 316h30L681 348h-33z" class="tr"/></g><g><path d="M710 215h170v205h-170z" fill="var(--coral)"/><path d="M702 201h186v16h-186z" class="tr"/><path d="M706 217h178v7h-178z" class="sd"/><path d="M849 215h31v205h-31z" class="sd"/><path d="M764 420V347.0a31.0 31.0 0 0 1 62 0V420z" class="gl" stroke="var(--trim)" stroke-width="6"/><path d="M795.0 320V420M764 376h62" stroke="var(--trim)" stroke-width="3"/><path d="M757 420h76v7h-76z" class="tr"/></g><g><path d="M880 188h210v232h-210z" fill="var(--teal)"/><path d="M880 189c25.2 0 29.400000000000002 -42.0 54.6 -42.0c8.4 -37.8 92.4 -37.8 100.8 0c25.2 0 29.400000000000002 42.0 54.6 42.0z" fill="var(--teal)" stroke="var(--trim)" stroke-width="9"/><path d="M1052 188h38v232h-38z" class="sd"/><path d="M898 280V239.0a17.0 17.0 0 0 1 34 0V280z" class="gl" stroke="var(--trim)" stroke-width="6"/><path d="M915.0 226V280M898 256h34" stroke="var(--trim)" stroke-width="3"/><path d="M891 280h48v7h-48z" class="tr"/><path d="M968 280V239.0a17.0 17.0 0 0 1 34 0V280z" class="gl" stroke="var(--trim)" stroke-width="6"/><path d="M985.0 226V280M968 256h34" stroke="var(--trim)" stroke-width="3"/><path d="M961 280h48v7h-48z" class="tr"/><path d="M1038 280V239.0a17.0 17.0 0 0 1 34 0V280z" class="gl" stroke="var(--trim)" stroke-width="6"/><path d="M1055.0 226V280M1038 256h34" stroke="var(--trim)" stroke-width="3"/><path d="M1031 280h48v7h-48z" class="tr"/><path d="M898 340h174v80h-174z" class="gl" stroke="var(--trim)" stroke-width="6"/><path d="M886 316h198l10 32h-218z" fill="var(--aw)"/><path d="M886 316h33L912 348h-36z" class="tr"/><path d="M952 316h33L985 348h-36z" class="tr"/><path d="M1018 316h33L1058 348h-36z" class="tr"/></g><g><path d="M1090 242h150v178h-150z" fill="var(--orange)"/><path d="M1090 243L1165.0 191L1240 243z" fill="var(--orange)"/><path d="M1165.0 191L1240 243h-30z" class="sd"/><path d="M1078 248L1165.0 185L1252 248" fill="none" stroke="var(--trim)" stroke-width="11"/><circle cx="1165.0" cy="227" r="10" class="gl" stroke="var(--trim)" stroke-width="5"/><path d="M1213 242h27v178h-27z" class="sd"/><path d="M1134 420V347.0a31.0 31.0 0 0 1 62 0V420z" class="gl" stroke="var(--trim)" stroke-width="6"/><path d="M1165.0 320V420M1134 376h62" stroke="var(--trim)" stroke-width="3"/><path d="M1127 420h76v7h-76z" class="tr"/></g><g><path d="M1240 158h190v262h-190z" fill="var(--pink)"/><path d="M1232 144h206v16h-206z" class="tr"/><path d="M1236 160h198v7h-198z" class="sd"/><path d="M1396 158h34v262h-34z" class="sd"/><path d="M1270 192h34v58h-34z" class="gl" stroke="var(--trim)" stroke-width="6"/><path d="M1287.0 196V250M1270 226h34" stroke="var(--trim)" stroke-width="3"/><path d="M1263 250h48v7h-48z" class="tr"/><path d="M1253 192h12v58h-12zM1309 192h12v58h-12z" class="sh"/><path d="M1366 192h34v58h-34z" class="gl" stroke="var(--trim)" stroke-width="6"/><path d="M1383.0 196V250M1366 226h34" stroke="var(--trim)" stroke-width="3"/><path d="M1359 250h48v7h-48z" class="tr"/><path d="M1349 192h12v58h-12zM1405 192h12v58h-12z" class="sh"/><path d="M1258 340h154v80h-154z" class="gl" stroke="var(--trim)" stroke-width="6"/><path d="M1246 316h178l10 32h-198z" fill="var(--aw)"/><path d="M1246 316h30L1269 348h-33z" class="tr"/><path d="M1305 316h30L1335 348h-33z" class="tr"/><path d="M1365 316h30L1401 348h-33z" class="tr"/></g><g><path d="M1430 215h200v205h-200z" fill="var(--blue)"/><path d="M1430 216c24.0 0 28.000000000000004 -40.0 52.0 -40.0c8.0 -36.0 88.0 -36.0 96.0 0c24.0 0 28.000000000000004 40.0 52.0 40.0z" fill="var(--blue)" stroke="var(--trim)" stroke-width="9"/><path d="M1594 215h36v205h-36z" class="sd"/><path d="M1499 420V347.0a31.0 31.0 0 0 1 62 0V420z" class="gl" stroke="var(--trim)" stroke-width="6"/><path d="M1530.0 320V420M1499 376h62" stroke="var(--trim)" stroke-width="3"/><path d="M1492 420h76v7h-76z" class="tr"/></g><path d="M872 262h-22" stroke="var(--iron)" stroke-width="4"/><path d="M842 268h18l-3 28h-12zM840 268l11-12 11 12z" fill="var(--iron)"/><path d="M846 273h10l-2 18h-6z" fill="var(--lamp)"/><g><path d="M706 196H838M716 196c0-26 30-26 30-8s-20 12-16 2M830 196c-4-22-30-20-28-4s18 10 14 0M738 196v16M818 196v16" fill="none" stroke="var(--iron)" stroke-width="5"/><path d="M722 212h112v66H722z" fill="var(--sign)" stroke="#d9b25f" stroke-width="2"/><text font-family="Young Serif,Georgia,serif" x="778" y="240" text-anchor="middle" font-size="23" fill="#f0cf80">Sapphire</text><text font-family="Young Serif,Georgia,serif" x="778" y="263" text-anchor="middle" font-size="13" fill="#fff">Shop &amp; repairs</text></g><path d="M-20 420H1640V440H-20z" fill="var(--stone)"/></g></svg>
+</section>
+<main>
+<dl class="facts"><div><dt>Open every day from 9:00&nbsp;am</dt><dd id="now">Nassau, The Bahamas</dd></div><div><dt>International Bazaar</dt><dd>Just off Bay Street, Nassau</dd></div><div><dt>Repairs and cleaning</dt><dd>Upstairs, with José himself</dd></div></dl>
 
-  <main id="top">
-    <section class="hero">
-      <div class="wrap hero-grid">
-        <div class="hero-copy">
-          <div class="eyebrow">Sapphire · International Bazaar · Nassau</div>
-          <h1>A little sparkle. A lot of island character.</h1>
-          <p class="intro">Discover jewelry, Bahamian coin pendants, handbags and sunglasses just off Bay Street — a lovely stop while you're in port.</p>
-          <div class="hero-actions">
-            <a class="btn btn-gold" href="#collections">Explore the shop <span class="arrow">↗</span></a>
-            <a class="btn btn-outline" href="#visit">Find us</a>
-          </div>
-          <div class="hero-note">Around five minutes from the cruise port</div>
-        </div>
-        <div class="hero-visual">
-          <img class="hero-photo" src="img/hero-handbag.webp" alt="Gold evening handbag covered in clear stones, displayed on a dark background" fetchpriority="high">
-          <div class="hero-caption"><span class="caption-mark">✦</span><span>Little treasures<br>to take home</span></div>
-        </div>
-      </div>
-    </section>
+<section class="band coins" id="coins"><div><h2>Take the Bahamas home on a chain</h2>
+<p class="lead">Real Bahamian coins, set as pendants. Tap your favorite to put it on your list.</p>
+<div class="picks"><button type="button" data-n="Sailboat coin, silver-tone setting"><img src="img/coin1.webp" width="148" height="148" alt=""><span>Sailboat, silver-tone</span></button><button type="button" data-n="Sailboat coin, gold-tone setting"><img src="img/coin2.webp" width="148" height="148" alt=""><span>Sailboat, gold-tone</span></button><button type="button" data-n="Coat of arms coin in color"><img src="img/coin3.webp" width="148" height="148" alt=""><span>Coat of arms, flamingo and marlin</span></button><button type="button" data-n="Gold-tone coat of arms coin"><img src="img/coin4.webp" width="148" height="148" alt=""><span>Coat of arms, all gold-tone</span></button></div>
+<div class="cost"><span>From</span>$60</div>
+<div class="acts"><a class="btn lite" href="https://wa.me/12424381852?text=Hi%2C%20I%27d%20like%20to%20ask%20about%20the%20Bahamian%20coin%20pendants.%20Which%20designs%20do%20you%20have%3F" target="_blank" rel="noopener">Ask which designs are in</a></div></div>
+<figure><img src="img/coins.webp" width="1000" height="1339" alt="Silver jewelry tree on the shop counter, hung with Bahamian coin pendants"></figure></section>
 
-    <div class="trust-strip" aria-label="Shop information">
-      <div class="wrap trust-grid">
-        <div class="trust-item"><span class="trust-icon">✧</span><div><strong>Jewelry & accessories</strong><small>Find something to make yours</small></div></div>
-        <div class="trust-item"><span class="trust-icon">⌖</span><div><strong>International Bazaar</strong><small>Bay Street, Nassau</small></div></div>
-        <div class="trust-item"><span class="trust-icon">◷</span><div><strong>Open every day</strong><small>From 9:00 am</small></div></div>
-      </div>
-    </div>
+<section class="band" id="bags"><h2>See a bag you like? Tap it.</h2>
+<p class="lead">This is our shelf. Everything you tap goes on a list, and one WhatsApp message asks us for the prices.</p>
+<p class="sale"><b>50% off</b><span>leather shoes and bags. Look for the sign on the shelf.</span></p>
+<div class="look"><div class="pins" id="pins-bags"><img src="img/bags.webp" width="1120" height="1540" alt="White display case with handbags on three glass shelves and three larger bags on top"></div>
+<div><ul class="names" id="names-bags"></ul></div></div>
+<div class="wide close">
+<figure><div class="pins" id="pins-clutch"><img loading="lazy" src="img/clutch.webp" width="1100" height="762" alt="Gold evening bag covered in small crystals, held by its chain"></div><figcaption><h3>Made to catch the light</h3><p>Evening bags look better up close. Come and hold one.</p><ul class="names" id="names-clutch"></ul></figcaption></figure></div>
+<div class="pair">
+<figure><div class="pins" id="pins-wall2"><img loading="lazy" src="img/wall2.webp" width="1010" height="943" alt="Shelves with a red flower bag, a butterfly bag, tan bags and quilted bags"></div><figcaption><h3>The color wall</h3><ul class="names" id="names-wall2"></ul></figcaption></figure>
+<figure><div class="pins" id="pins-packs"><img loading="lazy" src="img/packs.webp" width="1010" height="943" alt="Three backpacks on top of a dark display case with handbags inside"></div><figcaption><h3>Backpacks and the dark case</h3><ul class="names" id="names-packs"></ul></figcaption></figure>
+</div>
+<div class="wide">
+<figure><div class="pins" id="pins-wallets"><img loading="lazy" src="img/wallets.webp" width="1128" height="320" alt="Black, tan and grey wallets in rows behind glass"></div><figcaption><h3>Wallets</h3><p>We also carry leather bags, wallets and shoes made in Colombia.</p><ul class="names" id="names-wallets"></ul></figcaption></figure>
+</div></section>
 
-    <section class="section coins" id="coins">
-      <div class="wrap split">
-        <div class="image-frame">
-          <img src="img/coin-pendants.webp" alt="Silver-colored jewelry tree displaying Bahamian coin pendants, including sailboat and national coat of arms designs">
-          <span class="frame-label">A Bahamian keepsake</span>
-        </div>
-        <div class="split-copy">
-          <div class="eyebrow">Made to remember the islands</div>
-          <h2>Take a piece of the Bahamas home.</h2>
-          <p>Bahamian coins set as pendants, including designs with the sailboat or the flamingo and marlin in color. A special keepsake from your visit to Nassau.</p>
-          <div class="price">From $60 <small>Ask us about the designs available in store.</small></div>
-          <div class="hero-actions">
-            <a class="btn btn-dark" href="https://wa.me/12424381852?text=Hi%2C%20I%27d%20like%20to%20ask%20about%20the%20Bahamian%20coin%20pendants." target="_blank" rel="noopener">Ask about the coins <span class="arrow">↗</span></a>
-          </div>
-        </div>
-      </div>
-    </section>
+<section class="band jewels" id="jewelry"><div class="meet"><div><h2>The jewelry counter</h2>
+<p class="lead">Necklace sets, chains, bracelets, rings and watches. Tap the pieces you want to ask about, then come and try them on. The sandals behind the counter are for sale too.</p></div><img loading="lazy" src="img/counter.webp" width="1000" height="1229" alt="The Sapphire counter: necklaces and a coin tree on top, watches and bracelets in the glass, sandals on the shelves behind"></div>
+<div class="trio">
+<figure><div class="pins" id="pins-chains"><img loading="lazy" src="img/chains.webp" width="900" height="1200" alt="Gold-tone chains in four widths on a black velvet bust"></div><figcaption><h3>Chains</h3><ul class="names" id="names-chains"></ul></figcaption></figure>
+<figure><div class="pins" id="pins-medal"><img loading="lazy" src="img/medal.webp" width="748" height="997" alt="Sparkling chain with a round dollar-sign medallion on a black velvet bust"></div><figcaption><h3>Statement pieces</h3><ul class="names" id="names-medal"></ul></figcaption></figure>
+<figure><div class="pins" id="pins-rings"><img loading="lazy" src="img/rings.webp" width="900" height="1200" alt="Counter with a flower necklace set, bangles and two watches"></div><figcaption><h3>Sets, bangles and watches</h3><ul class="names" id="names-rings"></ul></figcaption></figure>
+<figure><div class="pins" id="pins-gold"><img loading="lazy" src="img/gold.webp" width="1100" height="694" alt="Three coin pendants and three boxed sets of gold-tone grillz under glass"></div><figcaption><h3>Gold coins and grillz</h3><ul class="names" id="names-gold"></ul></figcaption></figure>
+<figure><div class="pins" id="pins-window"><img loading="lazy" src="img/window.webp" width="1300" height="585" alt="Window with green-stone earrings and bracelets, a gold-tone necklace set and strands of chain"></div><figcaption><h3>The corner window</h3><ul class="names" id="names-window"></ul></figcaption></figure>
+<figure><div class="pins" id="pins-bracelets"><img loading="lazy" src="img/bracelets.webp" width="1100" height="756" alt="Two black velvet bars full of gold-tone and silver-tone bracelets"></div><figcaption><h3>Bracelets</h3><ul class="names" id="names-bracelets"></ul></figcaption></figure>
+</div></section>
 
-    <section class="section bags" id="collections">
-      <div class="wrap" id="bags">
-        <div class="section-head">
-          <div class="eyebrow">For the day, for dinner, for every day</div>
-          <h2>Bags with a little something extra.</h2>
-          <p>Browse statement pieces, sparkling evening bags and easy everyday styles. Tap a favorite and ask us for its price on WhatsApp.</p>
-        </div>
-        <div class="product-grid">
-          <a class="product-card" href="https://wa.me/12424381852?text=Hi%2C%20could%20you%20send%20me%20the%20price%20for%20the%20tan%20handbag%3F" target="_blank" rel="noopener">
-            <div class="product-image cutout"><img src="img/bag-classic-clean.webp" alt="Tan structured handbag with a curved flap, pleated front and round clasp" loading="lazy"></div>
-            <div class="product-meta"><strong>Everyday classic</strong><span>A warm, structured style</span><i>Ask the price ↗</i></div>
-          </a>
-          <a class="product-card" href="https://wa.me/12424381852?text=Hi%2C%20could%20you%20send%20me%20the%20price%20for%20the%20crossbody%20bag%3F" target="_blank" rel="noopener">
-            <div class="product-image cutout"><img src="img/bag-crossbody-clean.webp" alt="Brown patterned camera bag with a compact crossbody shape" loading="lazy"></div>
-            <div class="product-meta"><strong>Easy crossbody</strong><span>A hands-free everyday pick</span><i>Ask the price ↗</i></div>
-          </a>
-          <a class="product-card" href="https://wa.me/12424381852?text=Hi%2C%20could%20you%20send%20me%20the%20price%20for%20the%20sparkling%20evening%20bag%3F" target="_blank" rel="noopener">
-            <div class="product-image cutout"><img src="img/bag-evening-clean.webp" alt="Black evening handbag covered in rows of clear stones" loading="lazy"></div>
-            <div class="product-meta"><strong>Evening sparkle</strong><span>A little shine for going out</span><i>Ask the price ↗</i></div>
-          </a>
-          <a class="product-card" href="https://wa.me/12424381852?text=Hi%2C%20could%20you%20send%20me%20the%20price%20for%20the%20neutral%20tote%20bag%3F" target="_blank" rel="noopener">
-            <div class="product-image"><img src="img/bag-tote.webp" alt="Neutral two-tone tote bag with a small matching pouch" loading="lazy"></div>
-            <div class="product-meta"><strong>Room for the day</strong><span>A neutral carry-all style</span><i>Ask the price ↗</i></div>
-          </a>
-        </div>
-      </div>
-    </section>
+<section class="band shades" id="sunglasses"><div class="two"><div><h2>Left your sunglasses on the ship?</h2>
+<p class="lead">Try the Bazaar through a few lenses. Then pick from the whole wall, with a mirror right beside it.</p>
+<div class="tints" role="group" aria-label="Lens color"><button type="button" data-c="#4a4f63" style="--c:#4a4f63" aria-pressed="false">Dark</button><button type="button" data-c="#ff7fae" style="--c:#ff7fae" aria-pressed="true">Pink</button><button type="button" data-c="#ffc928" style="--c:#ffc928" aria-pressed="false">Yellow</button><button type="button" data-c="#5d8dff" style="--c:#5d8dff" aria-pressed="false">Blue</button></div>
+<div class="cost">$12<span>any pair on this wall</span></div>
+<div class="acts"><a class="btn lite" id="ask-shades" href="https://wa.me/12424381852?text=Hi%2C%20I%27d%20like%20to%20ask%20about%20your%20sunglasses." target="_blank" rel="noopener">Ask about sunglasses</a></div></div>
+<svg class="view" viewBox="0 0 1000 700" role="img" aria-label="The painted lane of the International Bazaar seen through a pair of sunglasses">
+<defs><path id="lens" d="M92 250Q88 214 126 212H420Q458 212 454 250L436 418Q424 506 340 506H204Q120 506 108 418Z"/><clipPath id="both"><use href="#lens"/><use href="#lens" transform="matrix(-1 0 0 1 1000 0)"/></clipPath></defs>
+<image href="img/lane.webp" y="-170" width="1000" height="1016"/><rect width="1000" height="700" fill="#fff6d8" opacity=".62"/>
+<g clip-path="url(#both)" style="isolation:isolate"><image href="img/lane.webp" y="-170" width="1000" height="1016"/><rect id="tint" width="1000" height="700" fill="#ff7fae" style="mix-blend-mode:multiply"/><path d="M150 200h90L120 520H30zM650 200h90L620 520h-90z" fill="#fff" opacity=".16"/></g>
+<g fill="none" stroke="#14141c" stroke-width="26" stroke-linejoin="round"><use href="#lens"/><use href="#lens" transform="matrix(-1 0 0 1 1000 0)"/><path d="M452 262Q500 226 548 262"/><path d="M94 240L-20 226M906 240L1020 226" stroke-width="34"/></g>
+<path d="M104 206H428M572 206H896" stroke="#fff" stroke-width="4" opacity=".45" stroke-linecap="round"/></svg></div>
+<div class="wall"><img loading="lazy" src="img/ship.webp" width="1100" height="733" alt="A pair of sunglasses held up in front of a cruise ship in Nassau"><img loading="lazy" src="img/rack.webp" width="1072" height="1213" alt="Four tall racks of sunglasses beside a mirror, under a handwritten sign: 1 x 12 dollars"></div></section>
 
-    <section class="section jewelry" id="jewelry">
-      <div class="wrap">
-        <div class="jewelry-head">
-          <div class="section-head">
-            <div class="eyebrow">A little gold, a little silver</div>
-            <h2>Find your everyday sparkle.</h2>
-            <p>Necklace sets, chains, bracelets, rings and watches. Come in, browse the displays and try on the pieces you love.</p>
-          </div>
-          <a class="btn btn-dark" href="https://wa.me/12424381852?text=Hi%2C%20I%27d%20like%20to%20ask%20about%20the%20jewelry%20selection." target="_blank" rel="noopener">Ask about jewelry <span class="arrow">↗</span></a>
-        </div>
-        <div class="jewelry-mosaic">
-          <figure><img data-lightbox src="img/jewelry-display.webp" alt="Jewelry display with necklaces, bracelets and decorative stands" loading="lazy"><figcaption class="photo-label">Necklaces & sets</figcaption></figure>
-          <figure><img data-lightbox src="img/jewelry-rings.webp" alt="Selection of rings and gold-tone jewelry in the display case" loading="lazy"><figcaption class="photo-label">Rings</figcaption></figure>
-          <figure><img data-lightbox src="img/jewelry-bracelets.webp" alt="Rows of gold-tone and silver-tone bracelets" loading="lazy"><figcaption class="photo-label">Bracelets</figcaption></figure>
-          <figure><img data-lightbox src="img/jewelry-necklace.webp" alt="Gold-colored necklace and matching earrings displayed on a grey bust" loading="lazy"><figcaption class="photo-label">More to discover</figcaption></figure>
-        </div>
-        <div class="jewelry-foot">
-          <p>We also carry leather bags, wallets and shoes made in Colombia.</p>
-          <a class="btn btn-dark" href="https://wa.me/12424381852?text=Hi%2C%20I%27m%20interested%20in%20your%20accessories." target="_blank" rel="noopener">Message the shop <span class="arrow">↗</span></a>
-        </div>
-      </div>
-    </section>
+<section class="band fix" id="repairs"><div class="duo"><img loading="lazy" src="img/jose-suit.webp" width="835" height="1044" alt="José smiling in a navy suit and aviator sunglasses"><img loading="lazy" src="img/jose.webp" width="1000" height="1250" alt="José at the polishing wheel in the workshop, wearing a magnifying visor and a grey polo shirt"></div>
+<div><p class="sale one"><b>No. 1</b><span>jeweler in the Bahamas, if you ask us</span></p><h2>Need a jeweler? Everyone says José</h2>
+<p class="lead">Ask around the Bahamas for a jeweler and you'll hear his name. José is the J in J's Jewelry Repairs, our family business. He has 10 years in Nassau, in gold, silver and platinum, and you speak with him directly.</p>
+<fieldset><legend>What does your piece need?</legend><div class="chips">
+<label><input type="checkbox" id="f1" value="resizing"><span>Ring resizing</span></label><label><input type="checkbox" id="f2" value="a broken chain fixed" checked><span>Broken chain</span></label><label><input type="checkbox" id="f3" value="a stone secured or replaced"><span>Loose or missing stone</span></label><label><input type="checkbox" id="f4" value="worn prongs repaired"><span>Worn prongs</span></label><label><input type="checkbox" id="f5" value="a clasp repaired"><span>Broken clasp</span></label><label><input type="checkbox" id="f6" value="soldering"><span>Soldering</span></label><label><input type="checkbox" id="f7" value="cleaning and polish" checked><span>Cleaning and polish</span></label></div></fieldset>
+<p class="msg" id="msg" aria-live="polite">Hi! I have a piece I'd like you to look at. Can I send a photo?</p>
+<div class="acts"><a class="btn lite" id="ask-fix" href="https://wa.me/12424381852?text=Hi%2C%20I%20have%20a%20piece%20I%27d%20like%20you%20to%20look%20at.%20Can%20I%20send%20a%20photo%3F" target="_blank" rel="noopener">Send it on WhatsApp</a></div></div></section>
 
-    <section class="section sunglasses" id="sunglasses">
-      <div class="wrap sunglasses-grid">
-        <div>
-          <div class="eyebrow">Ready for the sunshine</div>
-          <h2>Left your sunglasses on the ship?</h2>
-          <p>We've got a whole wall of styles to choose from. Dark, pink, yellow or blue — there's a mirror right beside them.</p>
-          <div class="price">Any pair on this wall, $12</div>
-          <a class="btn btn-gold" href="https://wa.me/12424381852?text=Hi%2C%20I%27d%20like%20to%20ask%20about%20your%20sunglasses." target="_blank" rel="noopener">Ask us about sunglasses <span class="arrow">↗</span></a>
-        </div>
-        <div class="sun-photo"><img data-lightbox src="img/sunglasses-wall-clean.webp" alt="Wall rack with rows of sunglasses in many shapes and colors" loading="lazy"></div>
-      </div>
-    </section>
+<section class="band clean" id="cleaning"><div class="rub"><div><h2>Cleaned until it shines again</h2>
+<p class="lead">José also cleans and polishes the pieces you already own. Rub the pendant to try it.</p>
+<div class="acts"><a class="btn" href="https://wa.me/12424381852?text=Hi%21%20I%20have%20a%20piece%20for%20Jos%C3%A9%20to%20clean%20and%20polish.%20Can%20I%20send%20you%20a%20photo%3F" target="_blank" rel="noopener">Ask about a cleaning</a><button class="x" id="polish" type="button">Polish it all</button></div></div>
+<figure class="cloth" id="cloth"><img src="img/shine.webp" width="1180" height="831" alt="Letter pendant covered in small stones, with a gold-tone quad bike on top, held in an open hand"><canvas aria-hidden="true"></canvas></figure></div>
+<div class="bench"><div><h3>From the workbench</h3><p>Rings, chains, big custom pendants: bring it up and José will tell you what it needs.</p><p>The dull look on the pendant above is only for this page.</p></div>
+<img loading="lazy" src="img/pendant.webp" width="900" height="900" alt="Round pendant covered in small stones, with two enamel figures and a small house on top"><img loading="lazy" src="img/ring.webp" width="800" height="800" alt="Ring with a large yellow stone held over the jeweler's tools"></div></section>
 
-    <section class="section repairs" id="repairs">
-      <div class="wrap repairs-grid">
-        <div class="repair-photos">
-          <img data-lightbox src="img/repair-workbench.webp" alt="Jewelry repair workbench with a ring being inspected" loading="lazy">
-          <img data-lightbox src="img/repair-ring-detail.webp" alt="Close view of a ring held above the jeweler's workbench" loading="lazy">
-        </div>
-        <div>
-          <div class="eyebrow">J's Jewelry Repairs · Upstairs</div>
-          <h2>Good work, done by the jeweler himself.</h2>
-          <p>Our jeweler has worked in Nassau for 10 years, in gold, silver and platinum. You'll speak directly with the person doing the work.</p>
-          <ul class="repair-list">
-            <li>Ring resizing</li><li>Broken chains</li><li>Loose or missing stones</li><li>Worn prongs</li><li>Broken clasps</li><li>Soldering</li><li>Cleaning & polish</li>
-          </ul>
-          <a class="btn btn-dark" href="https://wa.me/12424381852?text=Hi%2C%20I%20have%20a%20piece%20I%27d%20like%20you%20to%20look%20at.%20Can%20I%20send%20a%20photo%3F" target="_blank" rel="noopener">Ask about a repair <span class="arrow">↗</span></a>
-        </div>
-      </div>
-    </section>
+<section class="band visit" id="visit"><h2>Follow the painted lane to the mint-green wall</h2>
+<ol class="way"><li><img loading="lazy" src="img/lane.webp" width="1200" height="1219" alt="Stone lane between orange, teal, blue and pink buildings in the International Bazaar"><h3>Walk in from Bay Street</h3><p>Enter the International Bazaar and follow the lane between the painted buildings.</p></li>
+<li><img loading="lazy" src="img/sign.webp" width="900" height="1200" alt="Hanging black sign that reads Sapphire Jewelry Repair, next to a yellow building"><h3>Find the Jewelry Repair sign</h3><p>The shop is downstairs and repairs are upstairs. On a map, head for <a href="https://www.google.com/maps/search/?api=1&amp;query=The%20Bearded%20Clam%20Sports%20Bar%20Nassau&amp;query_place_id=ChIJidSp-wR9L4kRVm50jXwiEnY" target="_blank" rel="noopener">The Bearded Clam sports bar</a>. You can see it from our door.</p></li>
+<li><img loading="lazy" src="img/name.webp" width="900" height="1125" alt="Mint-green wall with the name Sapphire hand-lettered among flowers, and an arrow pointing right"><h3>Follow the arrow</h3><p>Our name is lettered on the mint-green wall. The arrow points to the door.</p></li>
+<li class="ship"><h3>Got a ship to catch?</h3><label for="aboard">Your all-aboard time</label><input type="time" id="aboard" value="16:30"><span class="by">Leave the shop by</span><output id="leave" for="aboard">3:55 pm</output><small>That's the five-minute walk plus 30 minutes to spare. Port lines change, so follow your ship's own advice.</small></li></ol></section>
+</main>
 
-    <section class="section visit" id="visit">
-      <div class="wrap">
-        <div class="section-head">
-          <div class="eyebrow">Just off Bay Street</div>
-          <h2>Find the mint-green wall.</h2>
-          <p>We're inside the International Bazaar in Nassau. Use these photos to spot the entrance when you arrive.</p>
-        </div>
-        <div class="visit-grid">
-          <article class="visit-card"><img data-lightbox src="img/bazaar-lane.webp" alt="Painted lane through the International Bazaar in Nassau" loading="lazy"><div><b>1. Walk into the Bazaar</b><p>Enter from Bay Street and follow the painted lane.</p></div></article>
-          <article class="visit-card"><img data-lightbox src="img/store-sign.webp" alt="Sapphire sign on the mint-green wall outside the shop" loading="lazy"><div><b>2. Look for our sign</b><p>Find the mint-green wall with the Sapphire flowers sign.</p></div></article>
-          <article class="visit-card"><img data-lightbox src="img/store-entry.webp" alt="Open shop entrance at the International Bazaar" loading="lazy"><div><b>3. Shop below, repairs above</b><p>For the jeweler, follow the red “Upstairs” sign.</p></div></article>
-        </div>
-        <div class="directions-note">
-          <p>Using a map? Head to <strong>The Bearded Clam sports bar</strong> — you can see it from our door.</p>
-          <a href="https://www.google.com/maps/search/?api=1&amp;query=The%20Bearded%20Clam%20Sports%20Bar%20Nassau&amp;query_place_id=ChIJidSp-wR9L4kRVm50jXwiEnY" target="_blank" rel="noopener">Open directions ↗</a>
-        </div>
-      </div>
-    </section>
-  </main>
+<footer><div class="in"><div><div class="big">Sapphire</div><p>International Bazaar, Bay Street<br>Nassau, The Bahamas<br>Open every day from 9:00 am</p></div>
+<div><h3>Talk to us</h3><ul><li><a href="tel:+12424381852">242-438-1852</a></li><li><a href="https://wa.me/12424381852?text=Hi%2C%20I%27m%20on%20your%20website%20and%20have%20a%20question." target="_blank" rel="noopener">WhatsApp</a></li><li><a href="https://search.google.com/local/writereview?placeid=ChIJr4WUR699L4kRDRexbfd5I5E" target="_blank" rel="noopener">Leave a Google review</a></li></ul></div>
+<div><h3>See what's new</h3><ul><li><a href="https://www.instagram.com/sapphirenassau" target="_blank" rel="noopener">Instagram</a></li><li><a href="https://www.tiktok.com/@sapphirenassau" target="_blank" rel="noopener">TikTok</a></li><li><a href="https://www.facebook.com/profile.php?id=61598285069768" target="_blank" rel="noopener">Facebook</a></li></ul></div></div>
+<svg class="sky" viewBox="0 0 1600 440" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><use href="#row"/></svg>
+<p class="copy">© <span id="year">2027</span> Sapphire, Nassau</p></footer>
 
-  <footer class="footer">
-    <div class="wrap">
-      <div class="footer-main">
-        <div>
-          <div class="footer-brand">Sapphire</div>
-          <p>Jewelry, handbags, sunglasses<br>and a little island sparkle.</p>
-          <p>International Bazaar, Bay Street<br>Nassau, The Bahamas<br>Open every day from 9:00 am</p>
-        </div>
-        <div>
-          <h3>Visit & contact</h3>
-          <div class="footer-links">
-            <a href="tel:+12424381852">242-438-1852</a>
-            <a href="https://wa.me/12424381852?text=Hi%2C%20I%27m%20on%20your%20website%20and%20have%20a%20question." target="_blank" rel="noopener">Message us on WhatsApp</a>
-            <a href="https://search.google.com/local/writereview?placeid=ChIJr4WUR699L4kRDRexbfd5I5E" target="_blank" rel="noopener">Leave a Google review</a>
-          </div>
-        </div>
-        <div>
-          <h3>Follow the shop</h3>
-          <div class="footer-links">
-            <a href="https://www.instagram.com/sapphirenassau" target="_blank" rel="noopener">Instagram ↗</a>
-            <a href="https://www.tiktok.com/@sapphirenassau" target="_blank" rel="noopener">TikTok ↗</a>
-            <a href="https://www.facebook.com/profile.php?id=61598285069768" target="_blank" rel="noopener">Facebook ↗</a>
-          </div>
-        </div>
-      </div>
-      <div class="footer-bottom"><span>© <span id="year">2027</span> Sapphire, Nassau.</span><span>See what's new in the shop before you visit.</span></div>
-    </div>
-  </footer>
-
-  <div class="mobile-bar">
-    <a class="btn btn-dark" href="https://wa.me/12424381852?text=Hi%2C%20I%27m%20on%20your%20website%20and%20have%20a%20question." target="_blank" rel="noopener">WhatsApp ↗</a>
-    <a class="btn" style="background:var(--gold);color:var(--navy)" href="#visit">Find us</a>
-  </div>
-
-  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Enlarged photo">
-    <button class="lightbox-close" id="lightboxClose" type="button" aria-label="Close photo">×</button>
-    <img id="lightboxImage" src="" alt="">
-  </div>
-
-  <script>
-    (function () {
-      var toggle = document.getElementById('menuToggle');
-      var links = document.getElementById('navLinks');
-      toggle.addEventListener('click', function () {
-        var open = links.classList.toggle('open');
-        toggle.setAttribute('aria-expanded', String(open));
-        toggle.setAttribute('aria-label', open ? 'Close navigation' : 'Open navigation');
-        toggle.textContent = open ? '×' : '☰';
-      });
-      links.querySelectorAll('a').forEach(function (link) {
-        link.addEventListener('click', function () {
-          links.classList.remove('open');
-          toggle.setAttribute('aria-expanded', 'false');
-          toggle.setAttribute('aria-label', 'Open navigation');
-          toggle.textContent = '☰';
-        });
-      });
-      document.getElementById('year').textContent = new Date().getFullYear();
-
-      var box = document.getElementById('lightbox');
-      var boxImg = document.getElementById('lightboxImage');
-      var close = document.getElementById('lightboxClose');
-      document.querySelectorAll('[data-lightbox]').forEach(function (img) {
-        img.addEventListener('click', function () {
-          boxImg.src = img.currentSrc || img.src;
-          boxImg.alt = img.alt;
-          box.classList.add('open');
-          close.focus();
-        });
-      });
-      function closeBox() { box.classList.remove('open'); boxImg.src = ''; }
-      close.addEventListener('click', closeBox);
-      box.addEventListener('click', function (event) { if (event.target === box) closeBox(); });
-      document.addEventListener('keydown', function (event) { if (event.key === 'Escape') closeBox(); });
-    })();
-  </script>
+<button class="btn tray" id="tray" type="button" hidden>Your list<b id="count">0</b></button>
+<dialog id="list" aria-labelledby="lt"><header><h2 id="lt" style="font-size:30px">Your list</h2><button class="x" id="close" type="button">Close</button></header><ul id="picked"></ul><p id="empty" hidden>Nothing here yet. Tap a bag or a piece of jewelry to add it.</p><a class="btn" id="send" target="_blank" rel="noopener" href="https://wa.me/12424381852">Ask for prices on WhatsApp</a><p>WhatsApp opens with the message written. You press send.</p></dialog>
+<div id="live" aria-live="polite" style="position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)"></div>
+<script src="env.js"></script><script src="gem.js"></script><script src="site.js"></script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
 </body>
 </html>

@@ -1,7 +1,7 @@
-SAPPHIRE — SITIO WEB ACTUALIZADO
+SAPPHIRE: VERSION DE CLAUDE
 
-1. Descarga y extrae el archivo ZIP en una carpeta.
-2. Abre el archivo index.html con Chrome, Edge, Firefox o Safari.
-3. No separes la carpeta img del index.html: contiene las fotos que utiliza la página.
+1. Extrae el ZIP en una carpeta y abre index.html.
+2. No separes index.html de los demas archivos ni de la carpeta img.
+3. Para publicarla, sube todo el contenido de la carpeta a tu hosting.
 
-La página se adapta a computadoras y celulares. Los botones de contacto y WhatsApp conservan el número que ya aparecía en el sitio original.
+Los textos estan en index.html, los colores en site.css y las piezas de las fotos en site.js (SPOTS).
